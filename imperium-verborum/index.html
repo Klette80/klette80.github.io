@@ -168,6 +168,24 @@
 
     .reset:hover { color: white; border-color: var(--bronze); }
 
+    .save-controls {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .save-control {
+      padding: 8px 10px;
+      color: #d0c4b1;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .save-control:hover { color: white; border-color: var(--bronze); }
+
     main {
       width: min(1450px, calc(100% - 36px));
       margin: 28px auto 50px;
@@ -2153,6 +2171,7 @@
     @media (max-width: 860px) {
       .topbar { position: static; flex-wrap: wrap; }
       .resources { width: 100%; overflow-x: auto; }
+      .save-controls { margin-left: auto; }
       .campaign-rail-top { grid-template-columns: repeat(4,minmax(105px,1fr)); }
       .strategy-grid { grid-template-columns: 1fr; }
       .map-dossier, .enemy-dossier { width: 190px; }
@@ -2203,6 +2222,11 @@
         <span class="resource-label">Serie</span>
         <span class="resource-value"><i>×</i><b id="streakValue">0</b></span>
       </div>
+    </div>
+    <div class="save-controls" aria-label="Spielstand sichern und laden">
+      <button class="save-control" id="saveExportButton" type="button">Spielstand herunterladen</button>
+      <button class="save-control" id="saveImportButton" type="button">Spielstand laden</button>
+      <input id="saveFileInput" type="file" accept=".json,application/json" hidden>
     </div>
     <button class="reset" id="resetButton" title="Spielstand zurücksetzen" aria-label="Spielstand zurücksetzen">↺</button>
   </header>
@@ -2696,6 +2720,7 @@
     </div>
   </section>
 
+  <script src="save-file.js"></script>
   <script>
     "use strict";
 
@@ -3141,6 +3166,18 @@
       function save(){ localStorage.setItem(SAVE_KEY,JSON.stringify({...state,currentCommand:null})); }
       if(loadedVersion>0&&loadedVersion<4)save();
       function reset(){ state=initialState(); save(); return snapshot(); }
+      function exportSaveFile(){
+        const exportedAt=new Date().toISOString();
+        const text=ImperiumSaveFile.serialize({...state,currentCommand:null},exportedAt);
+        return {text,exportedAt,state:snapshot()};
+      }
+      function importSaveFile(text){
+        const envelope=ImperiumSaveFile.parse(text);
+        const nextState=sanitize(envelope.state);
+        state=nextState;
+        save();
+        return {...envelope,state:snapshot()};
+      }
       function currentTarget(){ return state.regions.find(region=>region.unlocked&&!region.conquered)||null; }
       function randomItem(items){ return items[Math.floor(Math.random()*items.length)]; }
       function normalize(value){ return String(value).trim().toLowerCase().replaceAll("j","i"); }
@@ -3387,7 +3424,7 @@
         state.currentCommand={kind:"finite",regionId:target?.id||null,verb,tense:"praesens",person,mood:"ind",voice:"akt",gender:"m",situation:"Caesar übernimmt das Kommando. Bestätige den ersten klaren Befehl."};
         return clone(state.currentCommand);
       }
-      return Object.freeze({get:snapshot,reset,currentTarget,createCommand,expectedAnswer,submitAnswer,decay,canBattle,availablePower,levyUnit,unitLevel,commanderProgress,setCommander,finishBattle,resolveEvent,consumeSupplicatio,recordCapstone,markNarrative,setTutorialCommand,normalize});
+      return Object.freeze({get:snapshot,reset,exportSaveFile,importSaveFile,currentTarget,createCommand,expectedAnswer,submitAnswer,decay,canBattle,availablePower,levyUnit,unitLevel,commanderProgress,setCommander,finishBattle,resolveEvent,consumeSupplicatio,recordCapstone,markNarrative,setTutorialCommand,normalize});
     })();
 
     // ui-render — DOM und Inszenierung; keine Morphologie oder Kampfregeln
@@ -3412,7 +3449,7 @@
         mapDossierName:$("mapDossierName"),mapDossierMeta:$("mapDossierMeta"),mapDossierDetail:$("mapDossierDetail"),
         story:$("storySequence"),storyStage:$("storyStage"),storyTitle:$("storyTitle"),storyCaption:$("storyCaption"),storyText:$("storyText"),storyLatin:$("storyLatin"),storyNote:$("storyNote"),storyDots:$("storyDots"),storyCounter:$("storyCounter"),storyPrev:$("storyPrevButton"),storyNext:$("storyNextButton"),storySkip:$("storySkipButton"),storyAuto:$("storyAutoButton"),storyFinalActions:$("storyFinalActions"),
         tutorial:$("tutorialLayer"),tutorialSpotlight:$("tutorialSpotlight"),tutorialCard:$("tutorialCard"),tutorialStep:$("tutorialStep"),tutorialTitle:$("tutorialTitle"),tutorialText:$("tutorialText"),tutorialNext:$("tutorialNextButton"),
-        archiveOverlay:$("archiveOverlay"),archiveList:$("archiveList")
+        archiveOverlay:$("archiveOverlay"),archiveList:$("archiveList"),saveExport:$('saveExportButton'),saveImport:$("saveImportButton"),saveFileInput:$("saveFileInput")
       };
       const specialLabels={classis:"classis: Equites-Flanke halbiert",terror:"terror: Rally −2 Sekunden ohne Legaten",essedarii:"essedarii: Flankenwirkung halbiert",insidiae:"insidiae: erste Rally ohne Vorwarnung",equitatus:"equitatus: Flankenbonus halbiert",silva:"silva: Plänklerwirkung halbiert",oppidum:"oppidum: Höhenfestung",duplex_murus:"duplex murus: summative Doppelwall-Prüfung"};
       const battle={active:false,seed:0,command:null,timerId:null,rallyScores:[],ralliesTotal:1,rallyIndex:0,selection:null,moraleMod:1};
@@ -3429,6 +3466,30 @@
       const tenseLabel=t=>CONTENT.tenseLabels[t];
       const statusClass=r=>!r.unlocked?"locked":r.stability<35?"revolt":r.stability<70?"uneasy":r.conquered?"conquered":"safe";
       function showNotice(text,duration=3500){els.notice.textContent=text;els.notice.classList.add("show");clearTimeout(showNotice.t);showNotice.t=setTimeout(()=>els.notice.classList.remove("show"),duration);}
+      function exportSaveFile(){
+        try {
+          const save=GameState.exportSaveFile();
+          const url=URL.createObjectURL(new Blob([save.text],{type:"application/json"}));
+          const link=document.createElement("a");
+          link.href=url;link.download=`imperium-verborum-${save.exportedAt.slice(0,10)}.json`;
+          document.body.appendChild(link);link.click();link.remove();
+          setTimeout(()=>URL.revokeObjectURL(url),0);
+          showNotice("Spielstand wurde heruntergeladen.");
+        } catch(error) { showNotice(`Spielstand konnte nicht exportiert werden: ${error.message}`); }
+      }
+      async function importSaveFile(){
+        const file=els.saveFileInput.files?.[0];
+        try {
+          if(!file)return;
+          if(file.size>ImperiumSaveFile.MAX_FILE_BYTES)throw new Error("Die Datei ist zu groß (maximal 256 KB).");
+          const text=await file.text();
+          if(!confirm("Den aktuellen Spielstand durch diese Datei ersetzen?"))return;
+          GameState.importSaveFile(text);
+          showNotice("Spielstand geladen. Die Ansicht wird neu gestartet.");
+          setTimeout(()=>window.location.reload(),350);
+        } catch(error) { showNotice(`Spielstand konnte nicht geladen werden: ${error.message}`); }
+        finally { els.saveFileInput.value=""; }
+      }
       function tableHtml(rows){return `<table class="conj-table"><tbody>${rows.map(r=>`<tr><td>${r.person}</td><td><strong>${r.form}</strong></td></tr>`).join("")}</tbody></table>`;}
 
       function sequenceById(id){
@@ -3953,6 +4014,9 @@
       }
 
       function bind(){
+        els.saveExport.addEventListener("click",exportSaveFile);
+        els.saveImport.addEventListener("click",()=>els.saveFileInput.click());
+        els.saveFileInput.addEventListener("change",importSaveFile);
         els.answerForm.addEventListener("submit",submitMainAnswer);els.openBattle.addEventListener("click",openBattle);$("closeBattleButton").addEventListener("click",closeBattle);
         els.startBattle.addEventListener("click",startBattle);els.rallyForm.addEventListener("submit",submitRally);els.resultButton.addEventListener("click",resultContinue);
         document.querySelectorAll(".formation-slider").forEach(s=>s.addEventListener("input",updateFormation));
