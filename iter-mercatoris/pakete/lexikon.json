@@ -1,0 +1,1825 @@
+{
+ "_hinweis": "Wortschatz vor L32 und Namen. ab = Lektion der Einführung; 'basis' = vor L27 als bekannt angenommen (nicht belegt, vom Nutzer zu bestätigen). L27–L31 automatisch aus den Lernwortschatzlisten übernommen. Wortschatz L32–L37 steht in den Paketen l32.json bis l37.json.",
+ "eintraege": [
+  {
+   "lemma": "silva",
+   "ab": 27,
+   "angabe": "silva",
+   "de": "Wald"
+  },
+  {
+   "lemma": "inter",
+   "ab": 27,
+   "angabe": "inter Präp. m. Akk.",
+   "de": "unter, während; zwischen"
+  },
+  {
+   "lemma": "arbor",
+   "ab": 27,
+   "angabe": "arbor, arboris f",
+   "de": "Baum"
+  },
+  {
+   "lemma": "iuvenis",
+   "ab": 27,
+   "angabe": "iuvenis, iuvenis m",
+   "de": "junger Mann; Adj. jung"
+  },
+  {
+   "lemma": "accendere",
+   "ab": 27,
+   "angabe": "accendere, accendō, accendī, accēnsum",
+   "de": "anfeuern, anzünden"
+  },
+  {
+   "lemma": "ager",
+   "ab": 27,
+   "angabe": "ager, agrī m",
+   "de": "Acker, Feld, Gebiet"
+  },
+  {
+   "lemma": "vestigium",
+   "ab": 27,
+   "angabe": "vestīgium",
+   "de": "Spur, Fußsohle, Stelle"
+  },
+  {
+   "lemma": "magis",
+   "ab": 27,
+   "angabe": "magis Adv.",
+   "de": "mehr, eher"
+  },
+  {
+   "lemma": "natura",
+   "ab": 27,
+   "angabe": "nātūra",
+   "de": "Beschaffenheit, Natur, Wesen"
+  },
+  {
+   "lemma": "vetare",
+   "ab": 27,
+   "angabe": "vetāre, vetō, vetuī",
+   "de": "verhindern, verbieten"
+  },
+  {
+   "lemma": "demum",
+   "ab": 27,
+   "angabe": "dēmum Adv.",
+   "de": "endlich"
+  },
+  {
+   "lemma": "auris",
+   "ab": 27,
+   "angabe": "auris, auris f (Gen. Pl. -ium)",
+   "de": "Ohr"
+  },
+  {
+   "lemma": "accipere",
+   "ab": 27,
+   "angabe": "accipere, accipiō, accēpī, acceptum",
+   "de": "aufnehmen, erhalten, erfahren"
+  },
+  {
+   "lemma": "repetere",
+   "ab": 27,
+   "angabe": "repetere, repetō, repetīvī, repetītum",
+   "de": "(zurück)verlangen, wiederholen"
+  },
+  {
+   "lemma": "nihil",
+   "ab": 27,
+   "angabe": "nihil / nīl",
+   "de": "nichts"
+  },
+  {
+   "lemma": "nil",
+   "ab": 27,
+   "angabe": "nihil / nīl",
+   "de": "nichts"
+  },
+  {
+   "lemma": "huc",
+   "ab": 27,
+   "angabe": "hūc Adv.",
+   "de": "hierher"
+  },
+  {
+   "lemma": "ardere",
+   "ab": 27,
+   "angabe": "ārdēre, ārdeō, ārsī",
+   "de": "brennen"
+  },
+  {
+   "lemma": "rursus",
+   "ab": 27,
+   "angabe": "rūrsus Adv.",
+   "de": "wieder"
+  },
+  {
+   "lemma": "occurrere",
+   "ab": 27,
+   "angabe": "occurrere, occurrō, occurrī",
+   "de": "begegnen, entgegentreten"
+  },
+  {
+   "lemma": "tangere",
+   "ab": 27,
+   "angabe": "tangere, tangō, tetigī, tāctum",
+   "de": "berühren"
+  },
+  {
+   "lemma": "repellere",
+   "ab": 27,
+   "angabe": "repellere, repellō, reppulī, repulsum",
+   "de": "zurückstoßen, abweisen, vertreiben"
+  },
+  {
+   "lemma": "recipere",
+   "ab": 27,
+   "angabe": "recipere, recipiō, recēpī, receptum",
+   "de": "aufnehmen, wiederbekommen, zurücknehmen"
+  },
+  {
+   "lemma": "hinc",
+   "ab": 27,
+   "angabe": "hinc Adv.",
+   "de": "von hier, hierauf"
+  },
+  {
+   "lemma": "dolor",
+   "ab": 27,
+   "angabe": "dolor, dolōris m",
+   "de": "Schmerz"
+  },
+  {
+   "lemma": "membrum",
+   "ab": 27,
+   "angabe": "membrum",
+   "de": "Glied, Körperteil"
+  },
+  {
+   "lemma": "solvere",
+   "ab": 27,
+   "angabe": "solvere, solvō, solvī, solūtum",
+   "de": "auflösen, bezahlen, lösen"
+  },
+  {
+   "lemma": "dicere",
+   "ab": 27,
+   "angabe": "dīcere, dīcō, dīxī, dictum",
+   "de": "sagen, sprechen",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "dīcere",
+    "praes": "dīcō",
+    "perf": "dīxī",
+    "ppp": "dictum"
+   }
+  },
+  {
+   "lemma": "Narcissus",
+   "ab": 27,
+   "angabe": "Narcissus",
+   "de": "Narzissus (ein sehr schöner junger Mann)"
+  },
+  {
+   "lemma": "ipse",
+   "ab": 28,
+   "angabe": "ipse, ipsa, ipsum (Gen. ipsīus, Dat. ipsī)",
+   "de": "(er, sie, es) selbst"
+  },
+  {
+   "lemma": "epistula",
+   "ab": 28,
+   "angabe": "epistula",
+   "de": "Brief"
+  },
+  {
+   "lemma": "nullus",
+   "ab": 28,
+   "angabe": "nūllus, a, um (Gen. nūllīus, Dat.",
+   "de": "kein"
+  },
+  {
+   "lemma": "solacium",
+   "ab": 28,
+   "angabe": "sōlācium",
+   "de": "Trost(mittel)"
+  },
+  {
+   "lemma": "opus",
+   "ab": 28,
+   "angabe": "opus est m. Abl.",
+   "de": "es ist nötig, man braucht"
+  },
+  {
+   "lemma": "deserere",
+   "ab": 28,
+   "angabe": "dēserere, dēserō, dēseruī, dēsertum",
+   "de": "im Stich lassen, verlassen"
+  },
+  {
+   "lemma": "lectus",
+   "ab": 28,
+   "angabe": "lectus",
+   "de": "Bett, Liegesofa"
+  },
+  {
+   "lemma": "iacere",
+   "ab": 28,
+   "angabe": "iacēre, iaceō, iacuī",
+   "de": "liegen"
+  },
+  {
+   "lemma": "perpetuus",
+   "ab": 28,
+   "angabe": "perpetuus, a, um",
+   "de": "dauerhaft, ewig"
+  },
+  {
+   "lemma": "vigilia",
+   "ab": 28,
+   "angabe": "vigilia",
+   "de": "Nachtwache, (Wach-)Posten"
+  },
+  {
+   "lemma": "vix",
+   "ab": 28,
+   "angabe": "vix Adv.",
+   "de": "kaum, (nur) mit Mühe"
+  },
+  {
+   "lemma": "sustinere",
+   "ab": 28,
+   "angabe": "sustinēre, sustineō, sustinuī",
+   "de": "ertragen, standhalten"
+  },
+  {
+   "lemma": "timor",
+   "ab": 28,
+   "angabe": "timor, timōris m",
+   "de": "Angst, Furcht"
+  },
+  {
+   "lemma": "agitare",
+   "ab": 28,
+   "angabe": "agitāre, agitō",
+   "de": "betreiben, überlegen"
+  },
+  {
+   "lemma": "perdere",
+   "ab": 28,
+   "angabe": "perdere, perdō, perdidī, perditum",
+   "de": "verlieren, verschwenden, zugrunde richten"
+  },
+  {
+   "lemma": "tectum",
+   "ab": 28,
+   "angabe": "tēctum",
+   "de": "Dach, Haus"
+  },
+  {
+   "lemma": "beatus",
+   "ab": 28,
+   "angabe": "beātus, a, um",
+   "de": "glücklich, reich"
+  },
+  {
+   "lemma": "metuere",
+   "ab": 28,
+   "angabe": "metuere, metuō, metuī",
+   "de": "(sich) fürchten"
+  },
+  {
+   "lemma": "contingere",
+   "ab": 28,
+   "angabe": "contingere, contingō, contigī, contāctum",
+   "de": "berühren; gelingen"
+  },
+  {
+   "lemma": "suscipere",
+   "ab": 28,
+   "angabe": "suscipere, suscipiō, suscēpī, susceptum m. Akk.",
+   "de": "auf sich nehmen, sich (einer Sache) annehmen, unternehmen"
+  },
+  {
+   "lemma": "coniunx",
+   "ab": 28,
+   "angabe": "coniūnx, coniugis m/f",
+   "de": "Gatte, Gattin"
+  },
+  {
+   "lemma": "nubere",
+   "ab": 28,
+   "angabe": "nūbere, nūbō, nūpsī, nūptum m.",
+   "de": "heiraten"
+  },
+  {
+   "lemma": "premere",
+   "ab": 28,
+   "angabe": "premere, premō, pressī, pressum",
+   "de": "(unter)drücken, bedrängen"
+  },
+  {
+   "lemma": "ops",
+   "ab": 28,
+   "angabe": "ops, opis f",
+   "de": "Hilfe; Kraft; Pl. Macht, Mittel, Reichtum"
+  },
+  {
+   "lemma": "audacia",
+   "ab": 28,
+   "angabe": "audācia",
+   "de": "Frechheit, Kühnheit",
+   "morph": {
+    "wa": "nomen",
+    "nom": "audācia",
+    "gen": "audāciae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "bonum",
+   "ab": 28,
+   "angabe": "bonum",
+   "de": "das Gut(e)"
+  },
+  {
+   "lemma": "consumere",
+   "ab": 28,
+   "angabe": "cōnsūmere, cōnsūmō, cōnsūmpsī, cōnsūmptum",
+   "de": "verbrauchen, verwenden"
+  },
+  {
+   "lemma": "consulere",
+   "ab": 28,
+   "angabe": "cōnsulere in m. Akk.",
+   "de": "Maßnahmen ergreifen gegen"
+  },
+  {
+   "lemma": "arx",
+   "ab": 28,
+   "angabe": "arx, arcis f (Gen. Pl. -ium)",
+   "de": "Burg"
+  },
+  {
+   "lemma": "Penelopa",
+   "ab": 28,
+   "angabe": "Pēnelopa",
+   "de": "Penelope (Frau des Ulixes)"
+  },
+  {
+   "lemma": "Ulixes",
+   "ab": 28,
+   "angabe": "Ulixēs, Ulixis m",
+   "de": "Ulixes (Odysseus, König von Ithaka)"
+  },
+  {
+   "lemma": "magistratus",
+   "ab": 29,
+   "angabe": "magistrātus, magistrātūs m",
+   "de": "Amt; Beamter"
+  },
+  {
+   "lemma": "sacer",
+   "ab": 29,
+   "angabe": "sacer, sacra, sacrum (m. Gen.)",
+   "de": "geweiht, heilig"
+  },
+  {
+   "lemma": "idem",
+   "ab": 29,
+   "angabe": "īdem, eadem, idem",
+   "de": "derselbe, der gleiche"
+  },
+  {
+   "lemma": "nominare",
+   "ab": 29,
+   "angabe": "nōmināre, nōminō",
+   "de": "nennen"
+  },
+  {
+   "lemma": "motus",
+   "ab": 29,
+   "angabe": "mōtus, mōtūs m",
+   "de": "Bewegung"
+  },
+  {
+   "lemma": "terra",
+   "ab": 29,
+   "angabe": "terra",
+   "de": "Erde, Land",
+   "morph": {
+    "wa": "nomen",
+    "nom": "terra",
+    "gen": "terrae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "fluctus",
+   "ab": 29,
+   "angabe": "flūctus, flūctūs m",
+   "de": "Flut, Strömung"
+  },
+  {
+   "lemma": "quare",
+   "ab": 29,
+   "angabe": "quārē",
+   "de": "rel. Satzanschluss: deshalb"
+  },
+  {
+   "lemma": "memor",
+   "ab": 29,
+   "angabe": "memor, memoris m. Gen.",
+   "de": "in Erinnerung an"
+  },
+  {
+   "lemma": "metus",
+   "ab": 29,
+   "angabe": "metus, metūs m",
+   "de": "Angst"
+  },
+  {
+   "lemma": "persuadere",
+   "ab": 29,
+   "angabe": "persuādēre, persuādeō, persuāsī, persuāsum m. Dat.",
+   "de": "überzeugen (mit AcI / Inf.)"
+  },
+  {
+   "lemma": "neglegere",
+   "ab": 29,
+   "angabe": "neglegere, neglegō, neglēxī, neglēctum",
+   "de": "nicht (be)achten, vernachlässigen"
+  },
+  {
+   "lemma": "intra",
+   "ab": 29,
+   "angabe": "intrā Präp. m. Akk.",
+   "de": "innerhalb (von)"
+  },
+  {
+   "lemma": "domus",
+   "ab": 29,
+   "angabe": "domus, domūs f",
+   "de": "Haus"
+  },
+  {
+   "lemma": "vertere",
+   "ab": 29,
+   "angabe": "vertere, vertō, vertī, versum",
+   "de": "drehen, wenden"
+  },
+  {
+   "lemma": "frangere",
+   "ab": 29,
+   "angabe": "frangere, frangō, frēgī, frāctum",
+   "de": "zerbrechen"
+  },
+  {
+   "lemma": "cadere",
+   "ab": 29,
+   "angabe": "cadere, cadō, cecidī",
+   "de": "fallen"
+  },
+  {
+   "lemma": "demittere",
+   "ab": 29,
+   "angabe": "dēmittere, dēmittō, dēmīsī, dēmissum",
+   "de": "hinabschicken, sinken lassen"
+  },
+  {
+   "lemma": "manus",
+   "ab": 29,
+   "angabe": "manus, manūs f",
+   "de": "Hand"
+  },
+  {
+   "lemma": "caelum",
+   "ab": 29,
+   "angabe": "caelum",
+   "de": "Himmel"
+  },
+  {
+   "lemma": "tendere",
+   "ab": 29,
+   "angabe": "tendere, tendō, tetendī, tentum",
+   "de": "sich anstrengen, spannen; (aus)strecken"
+  },
+  {
+   "lemma": "luctus",
+   "ab": 29,
+   "angabe": "lūctus, lūctūs m",
+   "de": "Trauer"
+  },
+  {
+   "lemma": "plenus",
+   "ab": 29,
+   "angabe": "plēnus, a, um (m. Gen.)",
+   "de": "voll (von / mit)"
+  },
+  {
+   "lemma": "gemitus",
+   "ab": 29,
+   "angabe": "gemitus, gemitūs m",
+   "de": "Seufzen, Stöhnen; Traurigkeit"
+  },
+  {
+   "lemma": "occidere",
+   "ab": 29,
+   "angabe": "occidere, occidō, occidī",
+   "de": "umkommen, untergehen"
+  },
+  {
+   "lemma": "vivere",
+   "ab": 29,
+   "angabe": "vīvere, vīvō, vīxī",
+   "de": "leben",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "vīvere",
+    "praes": "vīvō",
+    "perf": "vīxī"
+   }
+  },
+  {
+   "lemma": "patres",
+   "ab": 30,
+   "angabe": "patrēs (cōnscrīptī), patrum (cōnscrīptōrum) m Pl.",
+   "de": "Senatoren"
+  },
+  {
+   "lemma": "mutare",
+   "ab": 30,
+   "angabe": "mūtāre, mūtō",
+   "de": "(ver)ändern, verwandeln"
+  },
+  {
+   "lemma": "adulescens",
+   "ab": 30,
+   "angabe": "adulēscēns, adulēscentis",
+   "de": "jung; Subst. junger Mann"
+  },
+  {
+   "lemma": "exstinguere",
+   "ab": 30,
+   "angabe": "exstinguere, exstinguō, exstīnxī, exstīnctum",
+   "de": "auslöschen, vernichten"
+  },
+  {
+   "lemma": "interest",
+   "ab": 30,
+   "angabe": "interest (m. Gen.)",
+   "de": "es ist wichtig (für jdn.)"
+  },
+  {
+   "lemma": "philosophia",
+   "ab": 30,
+   "angabe": "philosophia",
+   "de": "Philosophie"
+  },
+  {
+   "lemma": "aestimare",
+   "ab": 30,
+   "angabe": "aestimāre, aestimō",
+   "de": "einschätzen, beurteilen"
+  },
+  {
+   "lemma": "incipere",
+   "ab": 30,
+   "angabe": "incipere, incipiō, incēpī (coepī), inceptum",
+   "de": "anfangen, beginnen"
+  },
+  {
+   "lemma": "pars",
+   "ab": 30,
+   "angabe": "pars, partis f (Gen. Pl. -ium)",
+   "de": "Richtung, Seite, Teil"
+  },
+  {
+   "lemma": "disciplina",
+   "ab": 30,
+   "angabe": "disciplīna",
+   "de": "Disziplin, Lehre"
+  },
+  {
+   "lemma": "cognoscere",
+   "ab": 30,
+   "angabe": "cognōscere, cognōscō, cognōvī, cognitum",
+   "de": "erkennen, kennenlernen"
+  },
+  {
+   "lemma": "exercere",
+   "ab": 30,
+   "angabe": "exercēre, exerceō, exercuī",
+   "de": "üben, trainieren; quälen"
+  },
+  {
+   "lemma": "inopia",
+   "ab": 30,
+   "angabe": "inopia",
+   "de": "Mangel, Not"
+  },
+  {
+   "lemma": "male",
+   "ab": 30,
+   "angabe": "male Adv.",
+   "de": "schlecht, schlimm"
+  },
+  {
+   "lemma": "necessarius",
+   "ab": 30,
+   "angabe": "necessārius, a, um",
+   "de": "notwendig"
+  },
+  {
+   "lemma": "vindicare",
+   "ab": 30,
+   "angabe": "vindicāre in m. Akk.",
+   "de": "vorgehen gegen"
+  },
+  {
+   "lemma": "docere",
+   "ab": 30,
+   "angabe": "docēre, doceō, docuī, doctum",
+   "de": "lehren, unterrichten"
+  },
+  {
+   "lemma": "damnare",
+   "ab": 30,
+   "angabe": "damnāre, damnō",
+   "de": "verurteilen"
+  },
+  {
+   "lemma": "funus",
+   "ab": 30,
+   "angabe": "fūnus, fūneris n",
+   "de": "Begräbnis, Untergang"
+  },
+  {
+   "lemma": "modus",
+   "ab": 30,
+   "angabe": "modus",
+   "de": "Art, Weise; Maß"
+  },
+  {
+   "lemma": "corrumpere",
+   "ab": 30,
+   "angabe": "corrumpere, corrumpō, corrūpī, corruptum",
+   "de": "bestechen, verderben"
+  },
+  {
+   "lemma": "pellere",
+   "ab": 30,
+   "angabe": "pellere, pellō, pepulī, pulsum",
+   "de": "schlagen, vertreiben"
+  },
+  {
+   "lemma": "acerbus",
+   "ab": 30,
+   "angabe": "acerbus, a, um",
+   "de": "bitter, grausam, rücksichtslos"
+  },
+  {
+   "lemma": "resistere",
+   "ab": 30,
+   "angabe": "resistere, resistō, restitī",
+   "de": "stehenbleiben; Widerstand leisten"
+  },
+  {
+   "lemma": "reprehendere",
+   "ab": 30,
+   "angabe": "reprehendere, reprehendō, reprehendī, reprehēnsum",
+   "de": "kritisieren, wieder aufgreifen"
+  },
+  {
+   "lemma": "tollere",
+   "ab": 30,
+   "angabe": "tollere, tollō, sustulī, sublātum",
+   "de": "aufheben, in die Höhe heben, wegnehmen"
+  },
+  {
+   "lemma": "Graecus",
+   "ab": 30,
+   "angabe": "Graecus, a, um",
+   "de": "griechisch, Subst. Grieche"
+  },
+  {
+   "lemma": "socius",
+   "ab": 31,
+   "angabe": "socius",
+   "de": "Gefährte, Verbündeter"
+  },
+  {
+   "lemma": "colligere",
+   "ab": 31,
+   "angabe": "colligere, colligō, collēgī, collēctum",
+   "de": "sammeln"
+  },
+  {
+   "lemma": "exercitus",
+   "ab": 31,
+   "angabe": "exercitus, exercitūs m",
+   "de": "Heer"
+  },
+  {
+   "lemma": "occidere",
+   "ab": 31,
+   "angabe": "occīdere, occīdō, occīdī, occīsum",
+   "de": "niederschlagen, töten"
+  },
+  {
+   "lemma": "obtinere",
+   "ab": 31,
+   "angabe": "obtinēre, obtineō, obtinuī",
+   "de": "(in Besitz) haben, (besetzt) halten"
+  },
+  {
+   "lemma": "mens",
+   "ab": 31,
+   "angabe": "mēns, mentis f (Gen. Pl. -ium)",
+   "de": "Geist, Sinn, Verstand; Meinung"
+  },
+  {
+   "lemma": "honor",
+   "ab": 31,
+   "angabe": "honor / honōs, honōris m",
+   "de": "Ehre, Ehrenamt",
+   "morph": {
+    "wa": "nomen",
+    "nom": "honor",
+    "gen": "honōris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "lemma": "honos",
+   "ab": 31,
+   "angabe": "honor / honōs, honōris m",
+   "de": "Ehre, Ehrenamt"
+  },
+  {
+   "lemma": "condere",
+   "ab": 31,
+   "angabe": "condere, condō, condidī, conditum",
+   "de": "verwahren, verbergen, bestatten"
+  },
+  {
+   "lemma": "flagitium",
+   "ab": 31,
+   "angabe": "flāgitium",
+   "de": "Gemeinheit, Schandtat"
+  },
+  {
+   "lemma": "honestus",
+   "ab": 31,
+   "angabe": "honestus, a, um",
+   "de": "angesehen, ehrenhaft"
+  },
+  {
+   "lemma": "una",
+   "ab": 31,
+   "angabe": "ūnā Adv.",
+   "de": "zugleich, zusammen"
+  },
+  {
+   "lemma": "facinus",
+   "ab": 31,
+   "angabe": "facinus, facinoris n",
+   "de": "Handlung, Untat"
+  },
+  {
+   "lemma": "audere",
+   "ab": 31,
+   "angabe": "audēre, audeō",
+   "de": "wagen"
+  },
+  {
+   "lemma": "cavere",
+   "ab": 31,
+   "angabe": "cavēre, caveō, cāvī, cautum (m.",
+   "de": "sich hüten (vor), Vorsorge treffen"
+  },
+  {
+   "lemma": "aditus",
+   "ab": 31,
+   "angabe": "aditus, aditūs m",
+   "de": "Zugang"
+  },
+  {
+   "lemma": "difficilis",
+   "ab": 31,
+   "angabe": "difficilis, e",
+   "de": "schwierig"
+  },
+  {
+   "lemma": "custos",
+   "ab": 31,
+   "angabe": "cūstōs, cūstōdis m/f",
+   "de": "Wächter(in)"
+  },
+  {
+   "lemma": "lex",
+   "ab": 31,
+   "angabe": "lēx, lēgis f",
+   "de": "Gesetz, Bedingung"
+  },
+  {
+   "lemma": "constituere",
+   "ab": 31,
+   "angabe": "cōnstituere, cōnstituō, cōnstituī, constitūtum",
+   "de": "festsetzen, beschließen"
+  },
+  {
+   "lemma": "obsecrare",
+   "ab": 31,
+   "angabe": "obsecrāre, obsecrō",
+   "de": "anflehen, bitten"
+  },
+  {
+   "lemma": "venia",
+   "ab": 31,
+   "angabe": "venia",
+   "de": "Gefallen, Nachsicht, Verzeihung"
+  },
+  {
+   "lemma": "impetrare",
+   "ab": 31,
+   "angabe": "impetrāre, impetrō",
+   "de": "erreichen, durchsetzen"
+  },
+  {
+   "lemma": "invitus",
+   "ab": 31,
+   "angabe": "invītus, a, um",
+   "de": "ungern, gegen den Willen"
+  },
+  {
+   "lemma": "committere",
+   "ab": 31,
+   "angabe": "committere, committō, commīsī, commissum",
+   "de": "anvertrauen, veranstalten, zustande bringen"
+  },
+  {
+   "lemma": "Oedipus",
+   "ab": 31,
+   "angabe": "Oedipūs, Oedipodis m",
+   "de": "Ödipus (sagenhafter Herrscher der griechischen Stadt Theben)"
+  },
+  {
+   "lemma": "Thebae",
+   "ab": 31,
+   "angabe": "Thēbae, Thēbārum f Pl.",
+   "de": "Theben (Hauptstadt der griechischen Landschaft Böotien)"
+  },
+  {
+   "lemma": "Antigona",
+   "ab": 31,
+   "angabe": "Antigona",
+   "de": "Antigone (Tochter des Ödipus)"
+  },
+  {
+   "lemma": "Ismena",
+   "ab": 31,
+   "angabe": "Ismēna",
+   "de": "Ismene (Tochter des Ödipus)"
+  },
+  {
+   "lemma": "Creon",
+   "ab": 31,
+   "angabe": "Creōn, Creontis m",
+   "de": "Kreon (Schwager des Ödipus)"
+  },
+  {
+   "lemma": "a",
+   "ab": "basis",
+   "angabe": "ā/ab m. Abl.",
+   "de": "von, von ... her"
+  },
+  {
+   "lemma": "ad",
+   "ab": "basis",
+   "angabe": "ad m. Akk.",
+   "de": "zu, bei, an"
+  },
+  {
+   "lemma": "alius",
+   "ab": "basis",
+   "angabe": "alius, alia, aliud",
+   "de": "ein anderer"
+  },
+  {
+   "lemma": "alter",
+   "ab": "basis",
+   "angabe": "alter, altera, alterum",
+   "de": "der eine, der andere (von zweien); der zweite"
+  },
+  {
+   "lemma": "aliter",
+   "ab": "basis",
+   "angabe": "aliter Adv.",
+   "de": "anders"
+  },
+  {
+   "lemma": "amicus",
+   "ab": "basis",
+   "angabe": "amīcus",
+   "de": "Freund",
+   "morph": {
+    "wa": "nomen",
+    "nom": "amīcus",
+    "gen": "amīcī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "amphora",
+   "ab": "basis",
+   "angabe": "amphora",
+   "de": "Amphore, Krug",
+   "morph": {
+    "wa": "nomen",
+    "nom": "amphora",
+    "gen": "amphorae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "an",
+   "ab": "basis",
+   "angabe": "an",
+   "de": "oder (in der Frage)"
+  },
+  {
+   "lemma": "animus",
+   "ab": "basis",
+   "angabe": "animus",
+   "de": "Geist, Mut, Gesinnung",
+   "morph": {
+    "wa": "nomen",
+    "nom": "animus",
+    "gen": "animī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "annus",
+   "ab": "basis",
+   "angabe": "annus",
+   "de": "Jahr",
+   "morph": {
+    "wa": "nomen",
+    "nom": "annus",
+    "gen": "annī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "audire",
+   "ab": "basis",
+   "angabe": "audīre, audiō, audīvī, audītum",
+   "de": "hören",
+   "morph": {
+    "wa": "verb",
+    "klasse": "i",
+    "inf": "audīre",
+    "praes": "audiō",
+    "perf": "audīvī",
+    "ppp": "audītum"
+   }
+  },
+  {
+   "lemma": "bene",
+   "ab": "basis",
+   "angabe": "bene Adv.",
+   "de": "gut"
+  },
+  {
+   "lemma": "bonus",
+   "ab": "basis",
+   "angabe": "bonus, a, um",
+   "de": "gut",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "bonus",
+    "f": "bona",
+    "n": "bonum",
+    "komp": "melior",
+    "kompN": "melius",
+    "sup": "optimus"
+   }
+  },
+  {
+   "lemma": "cena",
+   "ab": "basis",
+   "angabe": "cēna",
+   "de": "Essen, Mahlzeit",
+   "morph": {
+    "wa": "nomen",
+    "nom": "cēna",
+    "gen": "cēnae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "consilium",
+   "ab": "basis",
+   "angabe": "cōnsilium",
+   "de": "Rat, Plan, Beschluss",
+   "morph": {
+    "wa": "nomen",
+    "nom": "cōnsilium",
+    "gen": "cōnsiliī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "cras",
+   "ab": "basis",
+   "angabe": "crās Adv.",
+   "de": "morgen"
+  },
+  {
+   "lemma": "cupere",
+   "ab": "basis",
+   "angabe": "cupere, cupiō, cupīvī, cupītum",
+   "de": "wünschen, verlangen, wollen",
+   "morph": {
+    "wa": "verb",
+    "klasse": "konsI",
+    "inf": "cupere",
+    "praes": "cupiō",
+    "perf": "cupīvī",
+    "ppp": "cupītum"
+   }
+  },
+  {
+   "lemma": "cura",
+   "ab": "basis",
+   "angabe": "cūra",
+   "de": "Sorge, Pflege",
+   "morph": {
+    "wa": "nomen",
+    "nom": "cūra",
+    "gen": "cūrae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "curare",
+   "ab": "basis",
+   "angabe": "cūrāre, cūrō",
+   "de": "sorgen für, sich kümmern um",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "cūrāre",
+    "praes": "cūrō",
+    "perf": "cūrāvī",
+    "ppp": "cūrātum"
+   }
+  },
+  {
+   "lemma": "dare",
+   "ab": "basis",
+   "angabe": "dare, dō, dedī, datum",
+   "de": "geben"
+  },
+  {
+   "lemma": "donum",
+   "ab": "basis",
+   "angabe": "dōnum",
+   "de": "Geschenk",
+   "morph": {
+    "wa": "nomen",
+    "nom": "dōnum",
+    "gen": "dōnī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "duo",
+   "ab": "basis",
+   "angabe": "duo, duae, duo",
+   "de": "zwei"
+  },
+  {
+   "lemma": "ego",
+   "ab": "basis",
+   "angabe": "ego",
+   "de": "ich",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "ego"
+   }
+  },
+  {
+   "lemma": "esse",
+   "ab": "basis",
+   "angabe": "esse, sum, fuī",
+   "de": "sein",
+   "morph": {
+    "wa": "verb",
+    "klasse": "esse",
+    "inf": "esse",
+    "praes": "sum",
+    "perf": "fuī",
+    "passiv": false
+   }
+  },
+  {
+   "lemma": "et",
+   "ab": "basis",
+   "angabe": "et",
+   "de": "und; auch"
+  },
+  {
+   "lemma": "ex",
+   "ab": "basis",
+   "angabe": "ē/ex m. Abl.",
+   "de": "aus, von ... her"
+  },
+  {
+   "lemma": "e",
+   "ab": "basis",
+   "angabe": "ē/ex m. Abl.",
+   "de": "aus, von ... her"
+  },
+  {
+   "lemma": "facere",
+   "ab": "basis",
+   "angabe": "facere, faciō, fēcī, factum",
+   "de": "machen, tun, handeln",
+   "morph": {
+    "wa": "verb",
+    "klasse": "konsI",
+    "inf": "facere",
+    "praes": "faciō",
+    "perf": "fēcī",
+    "ppp": "factum"
+   }
+  },
+  {
+   "lemma": "filius",
+   "ab": "basis",
+   "angabe": "fīlius",
+   "de": "Sohn",
+   "morph": {
+    "wa": "nomen",
+    "nom": "fīlius",
+    "gen": "fīliī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "forum",
+   "ab": "basis",
+   "angabe": "forum",
+   "de": "Marktplatz, Forum",
+   "morph": {
+    "wa": "nomen",
+    "nom": "forum",
+    "gen": "forī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "gaudere",
+   "ab": "basis",
+   "angabe": "gaudēre, gaudeō",
+   "de": "sich freuen"
+  },
+  {
+   "lemma": "habere",
+   "ab": "basis",
+   "angabe": "habēre, habeō, habuī, habitum",
+   "de": "haben, halten",
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "habēre",
+    "praes": "habeō",
+    "perf": "habuī",
+    "ppp": "habitum"
+   }
+  },
+  {
+   "lemma": "heri",
+   "ab": "basis",
+   "angabe": "herī Adv.",
+   "de": "gestern"
+  },
+  {
+   "lemma": "hic",
+   "ab": "basis",
+   "angabe": "hic, haec, hoc",
+   "de": "dieser, diese, dieses",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "hic"
+   }
+  },
+  {
+   "lemma": "hodie",
+   "ab": "basis",
+   "angabe": "hodiē Adv.",
+   "de": "heute"
+  },
+  {
+   "lemma": "homo",
+   "ab": "basis",
+   "angabe": "homō, hominis m",
+   "de": "Mensch",
+   "morph": {
+    "wa": "nomen",
+    "nom": "homō",
+    "gen": "hominis",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "lemma": "imperator",
+   "ab": "basis",
+   "angabe": "imperātor, imperātōris m",
+   "de": "Feldherr, Kaiser",
+   "morph": {
+    "wa": "nomen",
+    "nom": "imperātor",
+    "gen": "imperātōris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "lemma": "in",
+   "ab": "basis",
+   "angabe": "in m. Abl. / m. Akk.",
+   "de": "in, an, auf (wo?); in, nach (wohin?)"
+  },
+  {
+   "lemma": "ire",
+   "ab": "basis",
+   "angabe": "īre, eō, iī, itum",
+   "de": "gehen",
+   "morph": {
+    "wa": "verb",
+    "klasse": "ire",
+    "inf": "īre",
+    "praes": "eō",
+    "perf": "iī",
+    "passiv": false
+   }
+  },
+  {
+   "lemma": "is",
+   "ab": "basis",
+   "angabe": "is, ea, id",
+   "de": "er, sie, es; dieser",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "is"
+   }
+  },
+  {
+   "lemma": "legere",
+   "ab": "basis",
+   "angabe": "legere, legō, lēgī, lēctum",
+   "de": "lesen"
+  },
+  {
+   "lemma": "libenter",
+   "ab": "basis",
+   "angabe": "libenter Adv.",
+   "de": "gern"
+  },
+  {
+   "lemma": "magnus",
+   "ab": "basis",
+   "angabe": "magnus, a, um",
+   "de": "groß",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "magnus",
+    "f": "magna",
+    "n": "magnum",
+    "komp": "maior",
+    "kompN": "maius",
+    "sup": "maximus"
+   }
+  },
+  {
+   "lemma": "manere",
+   "ab": "basis",
+   "angabe": "manēre, maneō, mānsī",
+   "de": "bleiben, erwarten"
+  },
+  {
+   "lemma": "mensa",
+   "ab": "basis",
+   "angabe": "mēnsa",
+   "de": "Tisch"
+  },
+  {
+   "lemma": "mercator",
+   "ab": "basis",
+   "angabe": "mercātor, mercātōris m",
+   "de": "Kaufmann, Händler",
+   "morph": {
+    "wa": "nomen",
+    "nom": "mercātor",
+    "gen": "mercātōris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "lemma": "meus",
+   "ab": "basis",
+   "angabe": "meus, a, um",
+   "de": "mein"
+  },
+  {
+   "lemma": "merx",
+   "ab": "basis",
+   "angabe": "merx, mercis f",
+   "de": "Ware",
+   "morph": {
+    "wa": "nomen",
+    "nom": "merx",
+    "gen": "mercis",
+    "genus": "f",
+    "klasse": "3-misch"
+   }
+  },
+  {
+   "lemma": "multus",
+   "ab": "basis",
+   "angabe": "multus, a, um",
+   "de": "viel; Pl. viele",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "multus",
+    "f": "multa",
+    "n": "multum",
+    "komp": "plūr",
+    "kompNurPlural": true,
+    "kompIStammGenPl": true,
+    "sup": "plūrimus"
+   }
+  },
+  {
+   "lemma": "narrare",
+   "ab": "basis",
+   "angabe": "nārrāre, nārrō",
+   "de": "erzählen"
+  },
+  {
+   "lemma": "navigare",
+   "ab": "basis",
+   "angabe": "nāvigāre, nāvigō",
+   "de": "segeln, mit dem Schiff fahren"
+  },
+  {
+   "lemma": "navis",
+   "ab": "basis",
+   "angabe": "nāvis, nāvis f",
+   "de": "Schiff"
+  },
+  {
+   "lemma": "nemo",
+   "ab": "basis",
+   "angabe": "nēmō",
+   "de": "niemand"
+  },
+  {
+   "lemma": "non",
+   "ab": "basis",
+   "angabe": "nōn",
+   "de": "nicht"
+  },
+  {
+   "lemma": "nos",
+   "ab": "basis",
+   "angabe": "nōs",
+   "de": "wir",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "nos"
+   }
+  },
+  {
+   "lemma": "novus",
+   "ab": "basis",
+   "angabe": "novus, a, um",
+   "de": "neu",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "novus",
+    "f": "nova",
+    "n": "novum",
+    "steigerbar": false
+   }
+  },
+  {
+   "lemma": "nunc",
+   "ab": "basis",
+   "angabe": "nunc Adv.",
+   "de": "jetzt, nun"
+  },
+  {
+   "lemma": "omnis",
+   "ab": "basis",
+   "angabe": "omnis, e",
+   "de": "jeder, ganz; Pl. alle"
+  },
+  {
+   "lemma": "panis",
+   "ab": "basis",
+   "angabe": "pānis, pānis m",
+   "de": "Brot"
+  },
+  {
+   "lemma": "pater",
+   "ab": "basis",
+   "angabe": "pater, patris m",
+   "de": "Vater",
+   "morph": {
+    "wa": "nomen",
+    "nom": "pater",
+    "gen": "patris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "lemma": "patria",
+   "ab": "basis",
+   "angabe": "patria",
+   "de": "Heimat, Vaterland",
+   "morph": {
+    "wa": "nomen",
+    "nom": "patria",
+    "gen": "patriae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "pecunia",
+   "ab": "basis",
+   "angabe": "pecūnia",
+   "de": "Geld, Vermögen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "pecūnia",
+    "gen": "pecūniae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "post",
+   "ab": "basis",
+   "angabe": "post m. Akk. / Adv.",
+   "de": "nach, hinter; später"
+  },
+  {
+   "lemma": "postea",
+   "ab": "basis",
+   "angabe": "posteā Adv.",
+   "de": "später, nachher"
+  },
+  {
+   "lemma": "primus",
+   "ab": "basis",
+   "angabe": "prīmus, a, um",
+   "de": "der erste"
+  },
+  {
+   "lemma": "provincia",
+   "ab": "basis",
+   "angabe": "prōvincia",
+   "de": "Provinz",
+   "morph": {
+    "wa": "nomen",
+    "nom": "prōvincia",
+    "gen": "prōvinciae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "qui",
+   "ab": "basis",
+   "angabe": "quī, quae, quod",
+   "de": "der, die, das; welcher"
+  },
+  {
+   "lemma": "quis",
+   "ab": "basis",
+   "angabe": "quis?, quid?",
+   "de": "wer?, was?"
+  },
+  {
+   "lemma": "redire",
+   "ab": "basis",
+   "angabe": "redīre, redeō, rediī",
+   "de": "zurückkehren"
+  },
+  {
+   "lemma": "ridere",
+   "ab": "basis",
+   "angabe": "rīdēre, rīdeō, rīsī",
+   "de": "lachen, auslachen"
+  },
+  {
+   "lemma": "sed",
+   "ab": "basis",
+   "angabe": "sed",
+   "de": "aber, sondern"
+  },
+  {
+   "lemma": "servus",
+   "ab": "basis",
+   "angabe": "servus",
+   "de": "Sklave",
+   "morph": {
+    "wa": "nomen",
+    "nom": "servus",
+    "gen": "servī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "si",
+   "ab": "basis",
+   "angabe": "sī",
+   "de": "wenn, falls"
+  },
+  {
+   "lemma": "solum",
+   "ab": "basis",
+   "angabe": "sōlum Adv.",
+   "de": "nur"
+  },
+  {
+   "lemma": "statua",
+   "ab": "basis",
+   "angabe": "statua",
+   "de": "Statue, Standbild",
+   "morph": {
+    "wa": "nomen",
+    "nom": "statua",
+    "gen": "statuae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "lemma": "tantus",
+   "ab": "basis",
+   "angabe": "tantus, a, um",
+   "de": "so groß, so viel"
+  },
+  {
+   "lemma": "tenere",
+   "ab": "basis",
+   "angabe": "tenēre, teneō, tenuī",
+   "de": "halten, festhalten, besitzen"
+  },
+  {
+   "lemma": "tertius",
+   "ab": "basis",
+   "angabe": "tertius, a, um",
+   "de": "der dritte"
+  },
+  {
+   "lemma": "thermae",
+   "ab": "basis",
+   "angabe": "thermae, thermārum f Pl.",
+   "de": "Thermen, Badeanlage"
+  },
+  {
+   "lemma": "tu",
+   "ab": "basis",
+   "angabe": "tū",
+   "de": "du",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "tu"
+   }
+  },
+  {
+   "lemma": "tuus",
+   "ab": "basis",
+   "angabe": "tuus, a, um",
+   "de": "dein"
+  },
+  {
+   "lemma": "ubi",
+   "ab": "basis",
+   "angabe": "ubi",
+   "de": "wo; sobald"
+  },
+  {
+   "lemma": "velle",
+   "ab": "basis",
+   "angabe": "velle, volō, voluī",
+   "de": "wollen"
+  },
+  {
+   "lemma": "venire",
+   "ab": "basis",
+   "angabe": "venīre, veniō, vēnī, ventum",
+   "de": "kommen"
+  },
+  {
+   "lemma": "verbum",
+   "ab": "basis",
+   "angabe": "verbum",
+   "de": "Wort, Äußerung"
+  },
+  {
+   "lemma": "videre",
+   "ab": "basis",
+   "angabe": "vidēre, videō, vīdī, vīsum",
+   "de": "sehen",
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "vidēre",
+    "praes": "videō",
+    "perf": "vīdī",
+    "ppp": "vīsum"
+   }
+  },
+  {
+   "lemma": "villa",
+   "ab": "basis",
+   "angabe": "vīlla",
+   "de": "Landhaus, Villa"
+  },
+  {
+   "lemma": "vinum",
+   "ab": "basis",
+   "angabe": "vīnum",
+   "de": "Wein",
+   "morph": {
+    "wa": "nomen",
+    "nom": "vīnum",
+    "gen": "vīnī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "vir",
+   "ab": "basis",
+   "angabe": "vir, virī m",
+   "de": "Mann"
+  },
+  {
+   "lemma": "vocare",
+   "ab": "basis",
+   "angabe": "vocāre, vocō, vocāvī, vocātum",
+   "de": "rufen, nennen",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "vocāre",
+    "praes": "vocō",
+    "perf": "vocāvī",
+    "ppp": "vocātum"
+   }
+  },
+  {
+   "lemma": "laudare",
+   "ab": "basis",
+   "angabe": "laudāre, laudō, laudāvī, laudātum",
+   "de": "loben",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "laudāre",
+    "praes": "laudō",
+    "perf": "laudāvī",
+    "ppp": "laudātum"
+   }
+  },
+  {
+   "lemma": "vos",
+   "ab": "basis",
+   "angabe": "vōs",
+   "de": "ihr",
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "vos"
+   }
+  },
+  {
+   "lemma": "vendere",
+   "ab": 34,
+   "angabe": "vendere, vendō, vendidī, venditum",
+   "de": "verkaufen",
+   "hinweis": "Stammformen aus dem L34-Eintrag „magno pretio vendere, vendo, vendidi, venditum“.",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "vendere",
+    "praes": "vendō",
+    "perf": "vendidī",
+    "ppp": "venditum"
+   }
+  }
+ ],
+ "namen": [
+  {
+   "lemma": "Crassus",
+   "ab": 34,
+   "de": "Crassus, Kaufmann (Figur des Lehrwerks, L34)",
+   "name": true,
+   "morph": {
+    "wa": "nomen",
+    "nom": "Crassus",
+    "gen": "Crassī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "lemma": "Croesus",
+   "ab": 34,
+   "de": "Croesus, Kaufmann (Figur des Lehrwerks, L34)",
+   "name": true
+  },
+  {
+   "lemma": "Ephesus",
+   "ab": 34,
+   "de": "Ephesos (Stadt in Kleinasien)",
+   "name": true
+  },
+  {
+   "lemma": "Marcus",
+   "ab": 34,
+   "de": "Marcus, Sohn des Crassus (im Lehrwerk ab L35; im Spiel Reisender ab Station 1)",
+   "name": true
+  },
+  {
+   "lemma": "Roma",
+   "ab": "basis",
+   "de": "Rom",
+   "name": true
+  },
+  {
+   "lemma": "Demetrius",
+   "ab": 36,
+   "de": "Demetrius, Silberschmied in Ephesos (Figur des Lehrwerks, L36)",
+   "name": true
+  },
+  {
+   "lemma": "Paulus",
+   "ab": 36,
+   "de": "Paulus, Apostel (Figur des Lehrwerks, L36)",
+   "name": true
+  },
+  {
+   "lemma": "Flavus",
+   "ab": 37,
+   "de": "Flavus, Freigelassener in Trier (Figur des Lehrwerks, L37)",
+   "name": true
+  },
+  {
+   "lemma": "Augusta Treverorum",
+   "ab": 37,
+   "de": "Trier (Station der L37)",
+   "name": true
+  },
+  {
+   "lemma": "Treveri",
+   "ab": 37,
+   "de": "die Treverer (Stamm um Trier); Treverorum: der Treverer",
+   "name": true
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "lektion": 33,
+ "lehrwerk": "prima.nova",
+ "grammatik": "Komparativ und Superlativ, Ablativ des Vergleichs, quam mit Superlativ",
+ "quelle": "Lernset „Prima Nova L 33“ (Ausdruck eines Online-Lernsets), 23 Einträge",
+ "portionen": {
+  "1": "Einträge 1–11",
+  "2": "Einträge 12–23"
+ },
+ "wortschatz": [
+  {
+   "id": "l33-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "acer",
+   "angabe": "acer (m.), acris (f.), acre (n.)",
+   "de": "heftig, scharf",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "acer",
+    "f": "acris",
+    "n": "acre",
+    "gen": "acris"
+   }
+  },
+  {
+   "id": "l33-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "saevus",
+   "angabe": "saevus, saeva, saevum",
+   "de": "wütend",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "grausam",
+    "wild"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "saevus",
+    "f": "saeva",
+    "n": "saevum"
+   }
+  },
+  {
+   "id": "l33-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "quam",
+   "angabe": "quam (Adv.)",
+   "de": "als, wie; mit Superlativ: möglichst",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "möglichst"
+   ]
+  },
+  {
+   "id": "l33-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "quo eo",
+   "angabe": "quo ... eo (Adv.)",
+   "de": "je ... desto",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "je desto"
+   ]
+  },
+  {
+   "id": "l33-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "parcere",
+   "angabe": "parcere, parco, peperci, - (mit Dat.)",
+   "de": "schonen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "parco",
+    "perf": "peperci"
+   },
+   "frage": "parcere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "parcere",
+    "praes": "parco",
+    "perf": "peperci"
+   }
+  },
+  {
+   "id": "l33-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "ignis",
+   "angabe": "ignis, ignis m. (Gen. Pl. -ium)",
+   "de": "Feuer",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "ignis",
+    "gen": "ignis",
+    "genus": "m",
+    "klasse": "3-misch"
+   }
+  },
+  {
+   "id": "l33-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "reddere",
+   "angabe": "reddere, reddo, reddidi, redditum",
+   "de": "zurückgeben; mit doppeltem Akk.: machen zu",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "reddo",
+    "perf": "reddidi",
+    "ppp": "redditum"
+   },
+   "frage": "reddere",
+   "akzeptiert": [
+    "machen zu"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "reddere",
+    "praes": "reddo",
+    "perf": "reddidi",
+    "ppp": "redditum"
+   }
+  },
+  {
+   "id": "l33-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "familiaris",
+   "angabe": "familiaris (m./f.), familiare (n.)",
+   "de": "vertraut; Subst.: der Freund",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "freund"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "familiaris",
+    "f": "familiaris",
+    "n": "familiare",
+    "gen": "familiaris",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l33-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "parvus",
+   "angabe": "parvus, parva, parvum",
+   "de": "klein",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "parvus",
+    "f": "parva",
+    "n": "parvum",
+    "komp": "minor",
+    "kompN": "minus",
+    "sup": "minimus"
+   }
+  },
+  {
+   "id": "l33-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "educere",
+   "angabe": "educere, educo, eduxi, eductum",
+   "de": "hinausführen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "educo",
+    "perf": "eduxi",
+    "ppp": "eductum"
+   },
+   "frage": "educere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "educere",
+    "praes": "educo",
+    "perf": "eduxi",
+    "ppp": "eductum"
+   }
+  },
+  {
+   "id": "l33-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "carus",
+   "angabe": "carus, cara, carum",
+   "de": "lieb, teuer",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "wertvoll"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "carus",
+    "f": "cara",
+    "n": "carum"
+   }
+  },
+  {
+   "id": "l33-012",
+   "nr": 12,
+   "portion": 2,
+   "lemma": "effugere",
+   "angabe": "effugere, effugio, effugi, - (mit Akk.)",
+   "de": "entfliehen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "effugio",
+    "perf": "effugi"
+   },
+   "frage": "effugere",
+   "akzeptiert": [
+    "entkommen",
+    "fliehen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "konsI",
+    "inf": "effugere",
+    "praes": "effugio",
+    "perf": "effugi"
+   }
+  },
+  {
+   "id": "l33-013",
+   "nr": 13,
+   "portion": 2,
+   "lemma": "extra",
+   "angabe": "extra (Präp. mit Akk.)",
+   "de": "ausserhalb (von)",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l33-014",
+   "nr": 14,
+   "portion": 2,
+   "lemma": "conspicere",
+   "angabe": "conspicere, conspicio, conspexi, conspectum",
+   "de": "erblicken",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "conspicio",
+    "perf": "conspexi",
+    "ppp": "conspectum"
+   },
+   "frage": "conspicere",
+   "akzeptiert": [
+    "sehen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "konsI",
+    "inf": "conspicere",
+    "praes": "conspicio",
+    "perf": "conspexi",
+    "ppp": "conspectum"
+   }
+  },
+  {
+   "id": "l33-015",
+   "nr": 15,
+   "portion": 2,
+   "lemma": "praebere",
+   "angabe": "se praebere, praebo, praebui, praebitum (mit Akk.)",
+   "de": "sich zeigen (als)",
+   "wortart": "verb",
+   "frage": "se praebere (mit Akk.)",
+   "stammformen": {
+    "praes": "praebeo",
+    "perf": "praebui",
+    "ppp": "praebitum"
+   },
+   "akzeptiert": [
+    "zeigen"
+   ],
+   "hinweis": "Im Lernset steht „praebo“; die 1. Pers. Sg. lautet praebeo.",
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "praebere",
+    "praes": "praebeo",
+    "perf": "praebui",
+    "ppp": "praebitum"
+   }
+  },
+  {
+   "id": "l33-016",
+   "nr": 16,
+   "portion": 2,
+   "lemma": "saepe",
+   "angabe": "saepe (Adv.)",
+   "de": "oft",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "häufig"
+   ]
+  },
+  {
+   "id": "l33-017",
+   "nr": 17,
+   "portion": 2,
+   "lemma": "umbra",
+   "angabe": "umbra, umbrae f.",
+   "de": "Schatten",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "umbra",
+    "gen": "umbrae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l33-018",
+   "nr": 18,
+   "portion": 2,
+   "lemma": "dulcis",
+   "angabe": "dulcis (m./f.), dulce (n.)",
+   "de": "süss",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "dulcis",
+    "f": "dulcis",
+    "n": "dulce",
+    "gen": "dulcis"
+   }
+  },
+  {
+   "id": "l33-019",
+   "nr": 19,
+   "portion": 2,
+   "lemma": "numen",
+   "angabe": "numen, numinis n.",
+   "de": "Gottheit, göttlicher Wille",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "numen",
+    "gen": "numinis",
+    "genus": "n",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l33-020",
+   "nr": 20,
+   "portion": 2,
+   "lemma": "evenire",
+   "angabe": "evenire, evenio, eveni, eventum",
+   "de": "sich ereignen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "evenio",
+    "perf": "eveni",
+    "ppp": "eventum"
+   },
+   "frage": "evenire",
+   "akzeptiert": [
+    "geschehen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "i",
+    "inf": "evenire",
+    "praes": "evenio",
+    "perf": "eveni",
+    "ppp": "eventum"
+   }
+  },
+  {
+   "id": "l33-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "sedes",
+   "angabe": "sedes, sedis f.",
+   "de": "(Wohn-)Sitz",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "wohnsitz",
+    "sitz"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "sedes",
+    "gen": "sedis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l33-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "retinere",
+   "angabe": "retinere, retineo, retinui, retentum",
+   "de": "zurückhalten, festhalten",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "retineo",
+    "perf": "retinui",
+    "ppp": "retentum"
+   },
+   "frage": "retinere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "retinere",
+    "praes": "retineo",
+    "perf": "retinui",
+    "ppp": "retentum"
+   }
+  },
+  {
+   "id": "l33-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "communis",
+   "angabe": "communis (m./f.), commune (n.)",
+   "de": "gemeinsam",
+   "wortart": "adjektiv",
+   "hinweis": "Im Lernset steht „communi (n.)“; richtig ist commune.",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "communis",
+    "f": "communis",
+    "n": "commune",
+    "gen": "communis",
+    "steigerbar": false
+   }
+  }
+ ],
+ "formen_im_satz": []
+}

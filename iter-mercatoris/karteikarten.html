@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iter mercatoris – Karteikarten</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <style>
+    body { font-family: "Segoe UI", system-ui, Arial, sans-serif; margin: 1rem; color: #211c18; background: #fff; }
+    h1 { font-family: Georgia, serif; font-weight: normal; }
+    .auswahl label { margin-right: 1rem; display: inline-block; }
+    .hinweis { color: #675b50; font-size: .9rem; max-width: 46rem; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    td { border: 1px dashed #999; padding: .55rem .6rem; vertical-align: top; width: 50%; height: 3.4rem; }
+    td.la { font-family: Georgia, serif; font-size: 1.1rem; }
+    td small { display: block; color: #675b50; font-size: .75rem; margin-top: .2rem; }
+    .fach { display: inline-block; border: 1px solid #675b50; min-width: 1.2rem; text-align: center; margin-right: .15rem; font-size: .7rem; }
+    @media print {
+      .auswahl, .hinweis, button, h1 { display: none; }
+      body { margin: 0; }
+      tr { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Karteikarten für den Karteikasten</h1>
+  <p class="hinweis">Dieselben Wörter wie im Spiel. Ausdrucken, an der senkrechten Linie falten oder schneiden: links die lateinische Seite, rechts die deutsche Rückseite. Die Kästchen 1–5 auf der Rückseite dienen zum Ankreuzen des Fachs. Logik wie im Spiel: Fach 1 jede Sitzung, Fach 2 jede 2., Fach 3 jede 4., Fach 4 jede 8., Fach 5 als Stichprobe; richtig → ein Fach weiter, falsch → Fach 1 (aus Fach 4 und 5: Fach 2).</p>
+  <div class="auswahl" id="auswahl"></div>
+  <button type="button" onclick="window.print()">Drucken</button>
+  <table id="karten"></table>
+  <script src="js/morph.js"></script>
+  <script>
+    (async function () {
+      "use strict";
+      const LEKTIONEN = [32, 33, 34, 35, 36, 37];
+      const auswahl = document.getElementById("auswahl");
+      const tabelle = document.getElementById("karten");
+      let pakete;
+      try {
+        pakete = await Promise.all(LEKTIONEN.map((l) => fetch(`pakete/l${l}.json`).then((r) => r.json())));
+      } catch (e) {
+        tabelle.textContent = "Die Lernsets lassen sich nur über einen Webserver laden.";
+        return;
+      }
+      const gewaehlt = new Set(["32-1", "32-2", "33-1", "33-2", "34-1", "34-2"]);
+      for (const p of pakete) for (const portion of [1, 2]) {
+        const k = `${p.lektion}-${portion}`;
+        const cb = document.createElement("input");
+        cb.type = "checkbox"; cb.checked = gewaehlt.has(k);
+        cb.addEventListener("change", () => { if (cb.checked) gewaehlt.add(k); else gewaehlt.delete(k); zeichne(); });
+        const lab = document.createElement("label");
+        lab.append(cb, ` L${p.lektion} / ${portion}`);
+        auswahl.append(lab);
+      }
+      function zeichne() {
+        tabelle.replaceChildren();
+        for (const p of pakete) for (const w of p.wortschatz) {
+          if (!gewaehlt.has(`${p.lektion}-${w.portion}`)) continue;
+          const tr = document.createElement("tr");
+          const la = document.createElement("td");
+          la.className = "la"; la.lang = "la";
+          la.textContent = w.frage || w.angabe;
+          const de = document.createElement("td");
+          de.textContent = w.de;
+          const info = document.createElement("small");
+          const sf = w.stammformen ? [w.morph.inf, w.stammformen.praes, w.stammformen.perf, w.stammformen.ppp].filter(Boolean).join(", ") : w.angabe;
+          info.textContent = `${sf} · L${p.lektion} / ${w.portion} · `;
+          for (let f = 1; f <= 5; f++) { const s = document.createElement("span"); s.className = "fach"; s.textContent = f; info.append(s); }
+          de.append(info);
+          tr.append(la, de);
+          tabelle.append(tr);
+        }
+      }
+      zeichne();
+    })();
+  </script>
+</body>
+</html>

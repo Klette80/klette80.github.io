@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Iter mercatoris – Wiederholungsspiel zu prima.nova L32–37: Wortschatz mit Wiedervorlage, Formen im Satz, lateinische Episoden.">
+  <meta name="theme-color" content="#1f2421">
+  <title>Iter mercatoris</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/morph.js" defer></script>
+  <script src="js/answer.js" defer></script>
+  <script src="js/leitner.js" defer></script>
+  <script src="js/save-file.js" defer></script>
+  <script src="js/game.js" defer></script>
+</head>
+<body>
+  <header class="kopf">
+    <a class="zurueck" href="../" aria-label="Zur Spielbibliothek">&larr; Spiele</a>
+    <h1><button type="button" class="titel" data-nav="start">Iter mercatoris</button></h1>
+    <nav aria-label="Bereiche">
+      <button type="button" data-nav="pakete">Zuschalten</button>
+      <button type="button" data-nav="reise">Reise</button>
+      <button type="button" data-nav="spielstand">Spielstand</button>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <p class="laden" id="laden">Die Lernsets werden geladen …</p>
+
+    <!-- Startkarte -->
+    <section id="start" class="karte" hidden>
+      <h2>Startkarte</h2>
+      <div class="anleitung" id="anleitung">
+        <p><strong>So übst du:</strong> drei Sitzungen pro Woche, jede etwa 12 Minuten. Eine Sitzung hat bis zu drei Teile:</p>
+        <ol>
+          <li><strong>Wiedervorlage</strong> – du siehst ein lateinisches Wort und tippst die deutsche Bedeutung; bei Verben zusätzlich eine Stammform.</li>
+          <li><strong>Formen im Satz</strong> – eine markierte Form: Lernform und Bedeutung, Bestimmung, Bezugswort, Funktion.</li>
+          <li><strong>Episode</strong> – ein kurzer lateinischer Abschnitt der Reise und eine Entscheidung (nur wenn freigeschaltet).</li>
+        </ol>
+        <p><strong>Die fünf Fächer:</strong> Jedes Wort beginnt in Fach 1. Richtig → ein Fach weiter, falsch → zurück in Fach 1 (aus Fach 4 und 5 in Fach 2). Fach 1 kommt jede Sitzung, Fach 2 jede 2., Fach 3 jede 4., Fach 4 jede 8., Fach 5 als Stichprobe jede 16. Ein Wort ist <em>gesichert</em>, wenn es in Fach 5 steht und mindestens achtmal abgefragt wurde.</p>
+        <p><strong>Zuschalten:</strong> Neue Portionen schaltest du unter „Zuschalten“ ein, wenn sie im Unterricht aufgegeben werden. Alte Wörter bleiben im Umlauf.</p>
+        <p><strong>Wochenbericht:</strong> Notiere donnerstags ohne Namen die Zahl deiner Sitzungen und die drei Wörter mit den meisten Fehlern.</p>
+        <p class="klein">Dein Stand bleibt nur auf diesem Gerät, in diesem Browser. Es gibt keine Anmeldung, keine Rangliste und keine Punkte. Unter „Spielstand“ kannst du ihn als Datei sichern.</p>
+      </div>
+      <button type="button" class="haupt" id="sitzungStarten">Sitzung beginnen</button>
+      <p class="hinweis" id="startHinweis"></p>
+
+      <h3>Wochenbericht <span class="klein">(letzte 7 Tage)</span></h3>
+      <div id="wochenbericht"></div>
+
+      <h3>Deine Fächer</h3>
+      <div id="faecher" class="faecher"></div>
+      <div id="lektionsstand"></div>
+    </section>
+
+    <!-- Zuschalten -->
+    <section id="pakete" class="karte" hidden>
+      <h2>Lernsets zuschalten</h2>
+      <p>Schalte eine Portion ein, wenn sie aufgegeben wird. „Formen im Satz“ erst nach der Einführung der Grammatik im Unterricht. Ausschalten nimmt die Wörter aus der Wiedervorlage, ihr Stand bleibt erhalten.</p>
+      <div id="paketliste"></div>
+      <button type="button" data-nav="start">Zur Startkarte</button>
+    </section>
+
+    <!-- Sitzung -->
+    <section id="sitzung" class="karte" hidden>
+      <div class="sitzungskopf">
+        <span id="teil"></span>
+        <span id="fortschritt" class="klein"></span>
+      </div>
+      <div id="aufgabe"></div>
+    </section>
+
+    <!-- Ende einer Sitzung -->
+    <section id="ende" class="karte" hidden>
+      <h2>Sitzung beendet</h2>
+      <div id="endbericht"></div>
+      <button type="button" class="haupt" data-nav="start">Zur Startkarte</button>
+    </section>
+
+    <!-- Reise: Zeitleiste und Episoden -->
+    <section id="reise" class="karte" hidden>
+      <h2>Die Reise</h2>
+      <div id="zeitleiste"></div>
+      <div id="stationen"></div>
+      <button type="button" data-nav="start">Zur Startkarte</button>
+    </section>
+
+    <!-- Spielstand -->
+    <section id="spielstand" class="karte" hidden>
+      <h2>Spielstand</h2>
+      <p>Der Stand liegt im Speicher dieses Browsers. Sichere ihn als Datei, wenn du das Gerät wechselst oder den Browserverlauf löschst. Die Datei enthält keine Namen, nur Fächer, Abrufe und Sitzungsdaten.</p>
+      <div class="knoepfe">
+        <button type="button" id="saveExportButton">Spielstand als Datei sichern</button>
+        <button type="button" id="saveImportButton">Spielstand aus Datei laden</button>
+        <input type="file" id="saveFileInput" accept=".json,application/json" hidden>
+      </div>
+      <p class="hinweis" id="spielstandHinweis"></p>
+      <h3>Für den Karteikasten</h3>
+      <p><a href="karteikarten.html">Karteikarten der zugeschalteten Lernsets drucken</a></p>
+      <h3>Neu beginnen</h3>
+      <button type="button" id="zuruecksetzen" class="warnung">Spielstand auf diesem Gerät löschen</button>
+    </section>
+  </main>
+
+  <noscript><p class="karte">Iter mercatoris braucht JavaScript.</p></noscript>
+</body>
+</html>

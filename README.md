@@ -6,6 +6,7 @@ Eine statische Plattform für fachlich fundierte, erzählerische Browsergames im
 
 - **Imperium Verborum**: Historisches Latein-Strategiespiel zur Verbkonjugation im Gallischen Krieg.
 - **Orpheus: Die Kasus der Unterwelt**: Latein-Lernspiel zu Deklinationen und antiker Mythologie.
+- **Iter mercatoris**: Latein-Übungsspiel zu prima.nova L32–37 (Wortschatz mit Wiedervorlage, Formen im Satz, lateinische Episoden).
 - **Das Labyrinth von Kreta**: Latein-Abenteuer zu Deklinationen und Mythologie (Theseus, Minotaurus).
 - **NaTu-Quest**: Quiz-Abenteuer für Natur & Technik / Biologie (Klasse 5 & 6).
 

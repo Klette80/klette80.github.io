@@ -19,7 +19,7 @@
     noun("causa", "causae", "f", "a"),
     noun("domus", "domūs", "f", "domus"),
     noun("vīs", "vīs", "f", "vis"),
-    noun("mors", "mortis", "f", "third"),
+    noun("mors", "mortis", "f", "third-mixed"),
     noun("terra", "terrae", "f", "a"),
     noun("superī", "superōrum", "m", "o-plural"),
     noun("fortūna", "fortūnae", "f", "a"),

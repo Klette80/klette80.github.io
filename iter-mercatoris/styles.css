@@ -1,0 +1,221 @@
+/* Iter mercatoris — Farben und Schrift nach Imperium Verborum (Pergament, Bronze); keine Webfonts. */
+:root {
+  --ink: #211c18;
+  --ink-soft: #675b50;
+  --paper: #e8dcc4;
+  --paper-light: #f3ead8;
+  --paper-deep: #d1bc96;
+  --night: #1f2421;
+  --night-2: #2b312c;
+  --bronze: #ad8650;
+  --bronze-bright: #d3ad70;
+  --red: #8e2f2a;
+  --green: #4d6b46;
+  --blue: #3f5f78;
+  --violet: #6a4a7a;
+  --shadow: 0 16px 40px rgba(0, 0, 0, .28);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, Arial, sans-serif;
+  --radius: 6px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  padding: .7rem 1rem;
+  background: var(--night-2);
+  border-bottom: 2px solid var(--bronze);
+  color: var(--paper);
+}
+.kopf h1 { margin: 0; font-size: 1.35rem; }
+.kopf .titel {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--bronze-bright);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.kopf nav { display: flex; gap: .4rem; flex-wrap: wrap; }
+.kopf nav button, .zurueck {
+  color: var(--paper);
+  background: transparent;
+  border: 1px solid rgba(211, 173, 112, .45);
+  border-radius: var(--radius);
+  padding: .3rem .7rem;
+  font: inherit;
+  font-size: .9rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.kopf nav button:hover, .zurueck:hover { border-color: var(--bronze-bright); }
+
+main { max-width: 860px; margin: 0 auto; padding: 1rem; }
+
+.laden { color: var(--paper); text-align: center; padding: 3rem 1rem; }
+
+.karte {
+  background: var(--paper);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.2rem 1.4rem 1.5rem;
+  margin: 0 0 1.2rem;
+}
+.karte h2 { font-family: var(--serif); margin-top: 0; font-weight: normal; font-size: 1.6rem; border-bottom: 1px solid var(--paper-deep); padding-bottom: .3rem; }
+.karte h3 { font-family: var(--serif); font-weight: normal; font-size: 1.2rem; margin: 1.4rem 0 .4rem; }
+
+.klein { font-size: .85rem; color: var(--ink-soft); }
+.hinweis { color: var(--ink-soft); font-size: .9rem; min-height: 1.2em; }
+
+button { font: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+.karte button {
+  background: var(--paper-light);
+  color: var(--ink);
+  border: 1px solid var(--bronze);
+  border-radius: var(--radius);
+  padding: .5rem .9rem;
+  margin: .2rem .3rem .2rem 0;
+}
+.karte button:hover { background: #fffaf0; }
+.karte button.haupt {
+  background: var(--bronze);
+  border-color: #8c6a3a;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: .7rem 1.3rem;
+}
+.karte button.haupt:hover { background: #9a7444; }
+.karte button.warnung { border-color: var(--red); color: var(--red); }
+.karte button[disabled] { opacity: .5; cursor: default; }
+
+.anleitung { background: var(--paper-light); border-left: 4px solid var(--bronze); padding: .6rem 1rem; margin-bottom: 1rem; }
+.anleitung ol { padding-left: 1.2rem; }
+.anleitung p { margin: .5rem 0; }
+
+/* Fächer */
+.faecher { display: grid; grid-template-columns: repeat(6, 1fr); gap: .4rem; }
+.fach { background: var(--paper-light); border: 1px solid var(--paper-deep); border-radius: var(--radius); text-align: center; padding: .4rem .2rem; }
+.fach b { display: block; font-size: 1.3rem; font-family: var(--serif); }
+.fach span { font-size: .8rem; color: var(--ink-soft); }
+.lektionsstand { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .9rem; }
+.lektionsstand td, .lektionsstand th { border-bottom: 1px solid var(--paper-deep); padding: .25rem .4rem; text-align: left; }
+
+/* Wochenbericht */
+.woche { background: var(--paper-light); border: 1px dashed var(--bronze); border-radius: var(--radius); padding: .6rem .9rem; }
+.woche ol { margin: .3rem 0 0; padding-left: 1.4rem; }
+
+/* Zuschalten */
+.paket { border: 1px solid var(--paper-deep); border-radius: var(--radius); padding: .6rem .8rem; margin: .5rem 0; background: var(--paper-light); }
+.paket h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
+.paket label { display: inline-flex; align-items: center; gap: .35rem; margin: .2rem 1rem .2rem 0; }
+.paket input { width: 1.1rem; height: 1.1rem; }
+
+/* Sitzung */
+.sitzungskopf { display: flex; justify-content: space-between; border-bottom: 1px solid var(--paper-deep); padding-bottom: .3rem; margin-bottom: .8rem; font-family: var(--serif); }
+.lateinisch { font-family: var(--serif); font-size: 1.7rem; margin: .6rem 0 .2rem; }
+.herkunft { font-size: .85rem; color: var(--ink-soft); }
+.feld { display: block; margin: .7rem 0; }
+.feld span { display: block; font-size: .9rem; color: var(--ink-soft); margin-bottom: .15rem; }
+.feld input {
+  width: 100%;
+  font: inherit;
+  font-size: 1.1rem;
+  padding: .5rem .6rem;
+  border: 1px solid var(--bronze);
+  border-radius: var(--radius);
+  background: #fffdf8;
+}
+.rueckmeldung { margin-top: .8rem; padding: .7rem .9rem; border-radius: var(--radius); background: var(--paper-light); border-left: 5px solid var(--ink-soft); }
+.rueckmeldung.richtig { border-left-color: var(--green); }
+.rueckmeldung.falsch { border-left-color: var(--red); }
+.rueckmeldung p { margin: .3rem 0; }
+.rueckmeldung .urteil { font-weight: bold; }
+.richtig .urteil { color: var(--green); }
+.falsch .urteil { color: var(--red); }
+.linkknopf { background: none !important; border: 0 !important; color: var(--blue) !important; text-decoration: underline; padding: 0 !important; font-size: .9rem; }
+
+/* Satz mit Wörtern */
+.satz { font-family: var(--serif); font-size: 1.45rem; line-height: 2.1; margin: .5rem 0 .8rem; }
+.satz .wort {
+  display: inline-block;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 0 .2rem;
+  margin: 0 .05rem;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+.satz button.wort { border-color: var(--paper-deep); background: var(--paper-light); }
+.satz button.wort:hover { border-color: var(--bronze); }
+.satz .markiert { background: #f2d99c; border-color: var(--bronze); font-weight: bold; }
+.satz .bezug { background: #cfe0c9; border-color: var(--green); }
+.satz .gewaehlt { outline: 2px solid var(--blue); }
+
+.schritte { display: flex; gap: .3rem; margin-bottom: .5rem; flex-wrap: wrap; }
+.schritte span { font-size: .8rem; padding: .1rem .5rem; border-radius: 10px; background: var(--paper-light); border: 1px solid var(--paper-deep); color: var(--ink-soft); }
+.schritte span.aktiv { border-color: var(--bronze); color: var(--ink); font-weight: bold; }
+.schritte span.ok { border-color: var(--green); color: var(--green); }
+.schritte span.nein { border-color: var(--red); color: var(--red); }
+
+.gruppe { margin: .5rem 0; }
+.gruppe > span { display: block; font-size: .85rem; color: var(--ink-soft); }
+.gruppe button[aria-pressed="true"] { background: var(--bronze); color: #fff; border-color: #8c6a3a; }
+
+.optionen button { display: block; width: 100%; text-align: left; margin: .35rem 0; }
+.optionen button.loesung { border-color: var(--green); background: #e3eedf; }
+.optionen button.fehlwahl { border-color: var(--red); background: #f3dedb; }
+
+/* Zerlegung */
+.zerlegung { display: inline-flex; flex-wrap: wrap; gap: 2px; margin: .3rem 0; font-family: var(--serif); font-size: 1.3rem; }
+.zerlegung span { padding: .1rem .35rem; border-radius: 4px; position: relative; }
+.zerlegung small { display: block; font-family: var(--sans); font-size: .65rem; text-transform: uppercase; letter-spacing: .03em; }
+.t-stamm { background: #e7d8b6; }
+.t-bindevokal { background: #d9dee6; }
+.t-kennzeichen { background: #f0cfa5; color: #5a3410; }
+.t-endung { background: #d6e5d0; color: #23401c; }
+.t-hilfsverb { background: #e2d6ea; }
+.t-lernform, .t-form { background: #e7d8b6; }
+
+.glosse { min-height: 1.6em; font-size: .95rem; color: var(--blue); }
+.episodentext .wort { cursor: pointer; }
+
+/* Reise */
+.zeitleiste { position: relative; margin: 1rem 0 1.5rem; padding: 0 .5rem; }
+.zeitleiste svg { width: 100%; height: auto; }
+.station { border: 1px solid var(--paper-deep); background: var(--paper-light); border-radius: var(--radius); padding: .6rem .9rem; margin: .5rem 0; }
+.station.gesperrt { opacity: .6; }
+.station .latein { font-family: var(--serif); font-style: italic; }
+
+.knoepfe { display: flex; flex-wrap: wrap; gap: .3rem; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .karte { padding: 1rem; }
+  .faecher { grid-template-columns: repeat(3, 1fr); }
+  .lateinisch { font-size: 1.45rem; }
+  .satz { font-size: 1.25rem; }
+}
+
+@media print {
+  .kopf, button { display: none; }
+}
