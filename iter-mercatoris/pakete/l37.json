@@ -1,0 +1,1107 @@
+{
+ "lektion": 37,
+ "lehrwerk": "prima.nova",
+ "grammatik": "Konjunktiv Imperfekt und Plusquamperfekt; Irrealis",
+ "quelle": "Lernset L37 (Ausdruck eines Online-Lernsets), 27 Einträge; Fehler im Set: „cantāre Adv“",
+ "portionen": {
+  "1": "Einträge 1–17",
+  "2": "Einträge 18–27"
+ },
+ "wortschatz": [
+  {
+   "id": "l37-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "unde",
+   "angabe": "unde",
+   "de": "woher",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l37-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "quare",
+   "angabe": "quārē",
+   "de": "weshalb, wodurch; rel. Satzanschluss: deshalb",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "warum",
+    "deshalb",
+    "daher"
+   ]
+  },
+  {
+   "id": "l37-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "hercule",
+   "angabe": "hercule(s)!",
+   "de": "beim Herkules!",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "beim herkules",
+    "beim hercules",
+    "herkules"
+   ]
+  },
+  {
+   "id": "l37-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "quid actum est",
+   "angabe": "quid āctum est?",
+   "de": "was ist passiert?",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "was ist geschehen",
+    "was ist los"
+   ],
+   "lemmata": [
+    "quis",
+    "agere",
+    "esse"
+   ]
+  },
+  {
+   "id": "l37-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "libertinus",
+   "angabe": "lībertīnus",
+   "de": "Freigelassener",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "der freigelassene",
+    "ein freigelassener"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "lībertīnus",
+    "gen": "lībertīnī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l37-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "dives",
+   "angabe": "dīves, dīvitis",
+   "de": "reich",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "dīves",
+    "f": "dīves",
+    "n": "dīves",
+    "gen": "dīvitis",
+    "iStamm": false,
+    "ohneNeutrumPlural": true,
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l37-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "rarus",
+   "angabe": "rārus, a, um",
+   "de": "selten, vereinzelt",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "rārus",
+    "f": "rāra",
+    "n": "rārum"
+   }
+  },
+  {
+   "id": "l37-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "modo",
+   "angabe": "modo Adv.",
+   "de": "eben (noch); nur",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "gerade",
+    "soeben",
+    "eben"
+   ]
+  },
+  {
+   "id": "l37-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "singulus",
+   "angabe": "singulus, a, um",
+   "de": "je ein, jeder einzelne",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "einzeln",
+    "einzelne",
+    "je einer"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "singulus",
+    "f": "singula",
+    "n": "singulum",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l37-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "tres",
+   "angabe": "trēs, trēs, tria",
+   "de": "drei",
+   "wortart": "zahlwort"
+  },
+  {
+   "id": "l37-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "mollis",
+   "angabe": "mollis, e",
+   "de": "weich, angenehm; freundlich",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "zart",
+    "sanft"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "mollis",
+    "f": "mollis",
+    "n": "molle",
+    "gen": "mollis"
+   }
+  },
+  {
+   "id": "l37-012",
+   "nr": 12,
+   "portion": 1,
+   "lemma": "idoneus",
+   "angabe": "idōneus, a, um",
+   "de": "geeignet, passend",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "idōneus",
+    "f": "idōnea",
+    "n": "idōneum",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l37-013",
+   "nr": 13,
+   "portion": 1,
+   "lemma": "os",
+   "angabe": "ōs, ōris n",
+   "de": "Gesicht, Mund",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "ōs",
+    "gen": "ōris",
+    "genus": "n",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l37-014",
+   "nr": 14,
+   "portion": 1,
+   "lemma": "in ore omnium esse",
+   "angabe": "in ōre omnium esse",
+   "de": "in aller Munde sein",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "in aller munde sein",
+    "bekannt sein",
+    "berühmt sein"
+   ],
+   "lemmata": [
+    "in",
+    "os",
+    "omnis",
+    "esse"
+   ]
+  },
+  {
+   "id": "l37-015",
+   "nr": 15,
+   "portion": 1,
+   "lemma": "mihi magnae curae est",
+   "angabe": "mihi magnae cūrae est",
+   "de": "es ist mir sehr wichtig",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "es liegt mir sehr am herzen",
+    "es macht mir große sorge",
+    "es bereitet mir große sorge",
+    "es ist mir wichtig"
+   ],
+   "lemmata": [
+    "ego",
+    "magnus",
+    "cura",
+    "esse"
+   ]
+  },
+  {
+   "id": "l37-016",
+   "nr": 16,
+   "portion": 1,
+   "lemma": "spectare",
+   "angabe": "spectāre, spectō",
+   "de": "betrachten, hinsehen; anstreben",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "spectō"
+   },
+   "frage": "spectāre",
+   "akzeptiert": [
+    "anschauen",
+    "ansehen",
+    "zuschauen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "spectāre",
+    "praes": "spectō"
+   }
+  },
+  {
+   "id": "l37-017",
+   "nr": 17,
+   "portion": 1,
+   "lemma": "imponere",
+   "angabe": "impōnere, impōnō, imposuī, impositum",
+   "de": "auferlegen, (hin)einsetzen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "impōnō",
+    "perf": "imposuī",
+    "ppp": "impositum"
+   },
+   "frage": "impōnere",
+   "akzeptiert": [
+    "einsetzen",
+    "hineinsetzen",
+    "auflegen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "impōnere",
+    "praes": "impōnō",
+    "perf": "imposuī",
+    "ppp": "impositum"
+   }
+  },
+  {
+   "id": "l37-018",
+   "nr": 18,
+   "portion": 2,
+   "lemma": "pes",
+   "angabe": "pēs, pedis m",
+   "de": "Fuß",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "pēs",
+    "gen": "pedis",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l37-019",
+   "nr": 19,
+   "portion": 2,
+   "lemma": "nondum",
+   "angabe": "nōndum",
+   "de": "noch nicht",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l37-020",
+   "nr": 20,
+   "portion": 2,
+   "lemma": "tegere",
+   "angabe": "tegere, tegō, tēxī, tēctum",
+   "de": "bedecken, schützen, verbergen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "tegō",
+    "perf": "tēxī",
+    "ppp": "tēctum"
+   },
+   "frage": "tegere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "tegere",
+    "praes": "tegō",
+    "perf": "tēxī",
+    "ppp": "tēctum"
+   }
+  },
+  {
+   "id": "l37-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "cantare",
+   "angabe": "cantāre, cantō",
+   "de": "singen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cantō"
+   },
+   "frage": "cantāre",
+   "hinweis": "Im Lernset steht „cantāre Adv“; cantare ist ein Verb (a-Konjugation).",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "cantāre",
+    "praes": "cantō"
+   }
+  },
+  {
+   "id": "l37-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "nimium",
+   "angabe": "nimium",
+   "de": "(all)zu, (all)zu sehr",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "zu viel",
+    "zu sehr"
+   ]
+  },
+  {
+   "id": "l37-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "diligens",
+   "angabe": "dīligēns, dīligentis",
+   "de": "gewissenhaft, sorgfältig",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "fleißig"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "dīligēns",
+    "f": "dīligēns",
+    "n": "dīligēns",
+    "gen": "dīligentis"
+   }
+  },
+  {
+   "id": "l37-024",
+   "nr": 24,
+   "portion": 2,
+   "lemma": "bona animi",
+   "angabe": "bona animī n Pl.",
+   "de": "innere Werte",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "geistige werte",
+    "charakter",
+    "gute eigenschaften"
+   ],
+   "lemmata": [
+    "bonum",
+    "animus"
+   ]
+  },
+  {
+   "id": "l37-025",
+   "nr": 25,
+   "portion": 2,
+   "lemma": "laus",
+   "angabe": "laus, laudis f",
+   "de": "Lob, Ruhm",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "anerkennung"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "laus",
+    "gen": "laudis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l37-026",
+   "nr": 26,
+   "portion": 2,
+   "lemma": "laudi esse",
+   "angabe": "laudī esse",
+   "de": "lobenswert sein",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "zum lob gereichen",
+    "lob einbringen",
+    "ruhm bringen"
+   ],
+   "lemmata": [
+    "laus",
+    "esse"
+   ]
+  },
+  {
+   "id": "l37-027",
+   "nr": 27,
+   "portion": 2,
+   "lemma": "Hercules",
+   "angabe": "Herculēs, Herculis m",
+   "de": "Herkules (griechischer Nationalheld, Sohn Jupiters)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "hercules",
+    "herakles"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "Herculēs",
+    "gen": "Herculis",
+    "genus": "m",
+    "klasse": "3"
+   }
+  }
+ ],
+ "formen_im_satz": [
+  {
+   "id": "l37-s01",
+   "satz": "Si navem haberem, Romam navigarem.",
+   "lemmata": [
+    "si",
+    "navis",
+    "habere",
+    "Roma",
+    "navigare"
+   ],
+   "markiert": 2,
+   "lemma": "habere",
+   "bestimmung": {
+    "person": "1",
+    "numerus": "Sg",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "habe-re-m: Konjunktiv Imperfekt = Präsensstamm + Kennzeichen -re- + Endung. Konjunktiv Imperfekt im si-Satz: Irrealis der Gegenwart – „Wenn ich ein Schiff hätte, würde ich nach Rom segeln.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s02",
+   "satz": "Si Flavus dives non esset, tantos sumptus non faceret.",
+   "lemmata": [
+    "si",
+    "Flavus",
+    "dives",
+    "non",
+    "esse",
+    "tantus",
+    "sumptus",
+    "non",
+    "facere"
+   ],
+   "markiert": 4,
+   "lemma": "esse",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "es-se-t: Konjunktiv Imperfekt von esse. „Wenn Flavus nicht reich wäre, würde er nicht so große Ausgaben machen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s03",
+   "satz": "Si heri in thermis fuisses, Flavum vidisses.",
+   "lemmata": [
+    "si",
+    "heri",
+    "in",
+    "thermae",
+    "esse",
+    "Flavus",
+    "videre"
+   ],
+   "markiert": 6,
+   "lemma": "videre",
+   "bestimmung": {
+    "person": "2",
+    "numerus": "Sg",
+    "tempus": "Plqpf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [],
+   "funktion": "Irrealis der Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Gegenwart",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "vid-isse-s: Konjunktiv Plusquamperfekt = Perfektstamm + Kennzeichen -isse- + Endung. Irrealis der Vergangenheit: „… hättest du Flavus gesehen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s04",
+   "satz": "Si Crassus merces minore pretio vendidisset, Croesus eas emisset.",
+   "lemmata": [
+    "si",
+    "Crassus",
+    "merx",
+    "parvus",
+    "pretium",
+    "vendere",
+    "Croesus",
+    "is",
+    "emere"
+   ],
+   "markiert": 5,
+   "lemma": "vendere",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Plqpf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Irrealis der Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Gegenwart",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "vendid-isse-t: Konjunktiv Plusquamperfekt. „Wenn Crassus die Waren zu einem geringeren Preis verkauft hätte, hätte Croesus sie gekauft.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s05",
+   "satz": "Flavus in ore omnium esse cupiebat.",
+   "lemmata": [
+    "Flavus",
+    "in",
+    "os",
+    "omnis",
+    "esse",
+    "cupere"
+   ],
+   "markiert": 5,
+   "lemma": "cupere",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Impf",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Gegenwart",
+    "Irrealis der Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "cupi-e-ba-t: Indikativ Imperfekt (Kennzeichen -ba-), kein Konjunktiv. Der Satz berichtet eine Tatsache: „Flavus wollte in aller Munde sein.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s06",
+   "satz": "Si Flavus bona animi curaret, omnes eum laudarent.",
+   "lemmata": [
+    "si",
+    "Flavus",
+    "bona animi",
+    "bona animi",
+    "curare",
+    "omnis",
+    "is",
+    "laudare"
+   ],
+   "markiert": 7,
+   "lemma": "laudare",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Pl",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    5
+   ],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "lauda-re-nt: Konjunktiv Imperfekt. „Wenn Flavus sich um die inneren Werte kümmern würde, würden alle ihn loben.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s07",
+   "satz": "Si Marcus Ephesi mansisset, Demetrius ei epistulam non scripsisset.",
+   "lemmata": [
+    "si",
+    "Marcus",
+    "Ephesus",
+    "manere",
+    "Demetrius",
+    "is",
+    "epistula",
+    "non",
+    "scribere"
+   ],
+   "markiert": 8,
+   "lemma": "scribere",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Plqpf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    4
+   ],
+   "funktion": "Irrealis der Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Gegenwart",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "scrips-isse-t: Konjunktiv Plusquamperfekt von scribere (Perfektstamm scrips-). „Wenn Marcus in Ephesos geblieben wäre, hätte Demetrius ihm keinen Brief geschrieben.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s08",
+   "satz": "Si servi Flavum non ferrent, pedibus iret.",
+   "lemmata": [
+    "si",
+    "servus",
+    "Flavus",
+    "non",
+    "ferre",
+    "pes",
+    "ire"
+   ],
+   "markiert": 4,
+   "lemma": "ferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Pl",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "fer-re-nt: Konjunktiv Imperfekt von ferre. „Wenn die Sklaven Flavus nicht tragen würden, würde er zu Fuß gehen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s09",
+   "satz": "Si Flavus pedibus iret, nemo eum spectaret.",
+   "lemmata": [
+    "si",
+    "Flavus",
+    "pes",
+    "ire",
+    "nemo",
+    "is",
+    "spectare"
+   ],
+   "markiert": 3,
+   "lemma": "ire",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "i-re-t: Konjunktiv Imperfekt von ire. „Wenn Flavus zu Fuß ginge, würde niemand ihn anschauen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s10",
+   "satz": "Quis tibi dixit Flavum divitem esse?",
+   "lemmata": [
+    "quis",
+    "tu",
+    "dicere",
+    "Flavus",
+    "dives",
+    "esse"
+   ],
+   "markiert": 2,
+   "lemma": "dicere",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Perf",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Irrealis der Gegenwart",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "dix-it: Indikativ Perfekt (Perfektstamm dix- + Endung -it). Der Konjunktiv Plusquamperfekt hieße dixisset.",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s11",
+   "satz": "Si Hercules hodie viveret, Flavus eum spectaret.",
+   "lemmata": [
+    "si",
+    "Hercules",
+    "hodie",
+    "vivere",
+    "Flavus",
+    "is",
+    "spectare"
+   ],
+   "markiert": 3,
+   "lemma": "vivere",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Impf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Irrealis der Gegenwart",
+   "distraktoren": [
+    "Irrealis der Vergangenheit",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "viv-e-re-t: Konjunktiv Imperfekt mit Bindevokal e. „Wenn Herkules heute leben würde, würde Flavus ihn anschauen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l37-s12",
+   "satz": "Si me vocavisses, libenter venissem.",
+   "lemmata": [
+    "si",
+    "ego",
+    "vocare",
+    "libenter",
+    "venire"
+   ],
+   "markiert": 2,
+   "lemma": "vocare",
+   "bestimmung": {
+    "person": "2",
+    "numerus": "Sg",
+    "tempus": "Plqpf",
+    "modus": "Konj",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [],
+   "funktion": "Irrealis der Vergangenheit",
+   "distraktoren": [
+    "Irrealis der Gegenwart",
+    "Prädikat: Vergangenheit",
+    "Prädikat: Gegenwart"
+   ],
+   "erklaerung": "vocav-isse-s: Konjunktiv Plusquamperfekt. „Wenn du mich gerufen hättest, wäre ich gern gekommen.“",
+   "eingefuehrt": "L37 G",
+   "gegenlesen": "offen"
+  }
+ ],
+ "episode": {
+  "station": "Augusta Treverorum",
+  "titel": "Si Marcus …",
+  "ort_de": "Augusta Treverorum (Trier)",
+  "zeit": "3. Jh. n. Chr.",
+  "kultur": "In Augusta Treverorum multi homines divites in thermis magnis lavabant.",
+  "kultur_lemmata": [
+   "in",
+   "Augusta Treverorum",
+   "Augusta Treverorum",
+   "multus",
+   "homo",
+   "dives",
+   "in",
+   "thermae",
+   "magnus",
+   "lavare"
+  ],
+  "abschnitte": [
+   {
+    "text": "Multis annis post in Augusta Treverorum mercator quidam epistulas Marci legit. Ridet: „Si ego Marcus fuissem, aliter egissem!“",
+    "lemmata": [
+     "multus",
+     "annus",
+     "post",
+     "in",
+     "Augusta Treverorum",
+     "Augusta Treverorum",
+     "mercator",
+     "quidam",
+     "epistula",
+     "Marcus",
+     "legere",
+     "ridere",
+     "si",
+     "ego",
+     "Marcus",
+     "esse",
+     "aliter",
+     "agere"
+    ],
+    "entscheidung": {
+     "frage": "Was sagt der Kaufmann aus Trier?",
+     "optionen": [
+      "Wenn er Marcus gewesen wäre, hätte er anders gehandelt.",
+      "Wenn er Marcus wäre, würde er anders handeln.",
+      "Marcus hat anders gehandelt als er."
+     ],
+     "richtig": 0,
+     "begruendung": "fuissem und egissem: Konjunktiv Plusquamperfekt – Irrealis der Vergangenheit („wäre gewesen … hätte gehandelt“)."
+    }
+   },
+   {
+    "text": "Postremo mercator dicit: „Si Marcus hodie viveret, in thermis Treverorum Flavum spectaret et rideret.“",
+    "lemmata": [
+     "postremo",
+     "mercator",
+     "dicere",
+     "si",
+     "Marcus",
+     "hodie",
+     "vivere",
+     "in",
+     "thermae",
+     "Treveri",
+     "Flavus",
+     "spectare",
+     "et",
+     "ridere"
+    ],
+    "entscheidung": {
+     "frage": "Was sagt der Kaufmann zuletzt?",
+     "optionen": [
+      "Wenn Marcus heute lebte, würde er Flavus in den Thermen anschauen und lachen.",
+      "Marcus hat Flavus in den Thermen von Trier gesehen und gelacht.",
+      "Wenn Marcus heute gelebt hätte, hätte er Flavus angeschaut."
+     ],
+     "richtig": 0,
+     "begruendung": "viveret, spectaret, rideret: Konjunktiv Imperfekt – Irrealis der Gegenwart („wenn er lebte, würde er …“)."
+    }
+   }
+  ],
+  "rueckblick": {
+   "anleitung": "Der Kaufmann bildet aus jeder deiner Entscheidungen einen Satz über das, was Marcus nicht getan hat. Ordne jedem Satz die Folge zu.",
+   "s1": [
+    {
+     "zu_option": 1,
+     "satz": "Si Marcus amphoras maiores emisset, nunc plus vini haberet.",
+     "folge": "Er hätte jetzt mehr Wein.",
+     "distraktoren": [
+      "Er hätte jetzt besseren Wein.",
+      "Er hätte damals weniger bezahlt und hätte jetzt keinen Wein."
+     ],
+     "lemmata": [
+      "si",
+      "Marcus",
+      "amphora",
+      "magnus",
+      "emere",
+      "nunc",
+      "multus",
+      "vinum",
+      "habere"
+     ]
+    },
+    {
+     "zu_option": 0,
+     "satz": "Si Marcus vinum optimum emisset, nunc minus pecuniae haberet.",
+     "folge": "Er hätte jetzt weniger Geld.",
+     "distraktoren": [
+      "Er hätte jetzt mehr Wein.",
+      "Er hätte den Wein billiger bekommen."
+     ],
+     "lemmata": [
+      "si",
+      "Marcus",
+      "vinum",
+      "bonus",
+      "emere",
+      "nunc",
+      "parvus",
+      "pecunia",
+      "habere"
+     ]
+    }
+   ],
+   "s2": [
+    {
+     "zu_option": 1,
+     "satz": "Si servus dulcia Asiae emisset, cena magno constitisset.",
+     "folge": "Das Essen wäre teuer gewesen.",
+     "distraktoren": [
+      "Das Essen wäre billig gewesen.",
+      "Die Freunde wären nicht gekommen."
+     ],
+     "lemmata": [
+      "si",
+      "servus",
+      "dulcis",
+      "Asia",
+      "emere",
+      "cena",
+      "magnus",
+      "constare"
+     ]
+    },
+    {
+     "zu_option": 0,
+     "satz": "Si servus solum panem emisset, sumptus parvi fuissent.",
+     "folge": "Die Ausgaben wären gering gewesen.",
+     "distraktoren": [
+      "Das Essen wäre teuer gewesen.",
+      "Es hätte kein Brot gegeben."
+     ],
+     "lemmata": [
+      "si",
+      "servus",
+      "solum",
+      "panis",
+      "emere",
+      "sumptus",
+      "parvus",
+      "esse"
+     ]
+    }
+   ],
+   "s3": [
+    {
+     "zu_option": 1,
+     "satz": "Si Marcus statuam non emisset, Demetrius eam alii vendidisset.",
+     "folge": "Demetrius hätte sie einem anderen verkauft.",
+     "distraktoren": [
+      "Demetrius hätte sie Marcus geschenkt.",
+      "Marcus hätte sie gestohlen."
+     ],
+     "lemmata": [
+      "si",
+      "Marcus",
+      "statua",
+      "non",
+      "emere",
+      "Demetrius",
+      "is",
+      "alius",
+      "vendere"
+     ]
+    },
+    {
+     "zu_option": 0,
+     "satz": "Si Marcus statuam emisset, nunc in villa eius esset.",
+     "folge": "Sie stünde jetzt in seinem Landhaus.",
+     "distraktoren": [
+      "Sie stünde jetzt im Tempel der Diana.",
+      "Demetrius hätte sie behalten."
+     ],
+     "lemmata": [
+      "si",
+      "Marcus",
+      "statua",
+      "emere",
+      "nunc",
+      "in",
+      "villa",
+      "is",
+      "esse"
+     ]
+    }
+   ]
+  },
+  "gegenlesen": "offen"
+ }
+}

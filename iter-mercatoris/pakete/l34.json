@@ -1,0 +1,1104 @@
+{
+ "lektion": 34,
+ "lehrwerk": "prima.nova",
+ "grammatik": "unregelmäßige Steigerung; Dativ des Zwecks und des Vorteils",
+ "quelle": "Lernset „prima nova – Lektion 34“ (Ausdruck eines Online-Lernsets), 32 Einträge",
+ "portionen": {
+  "1": "Einträge 1–16",
+  "2": "Einträge 17–32"
+ },
+ "wortschatz": [
+  {
+   "id": "l34-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "melior",
+   "angabe": "melior, melius (n), Gen. melioris",
+   "de": "besser",
+   "wortart": "adjektiv",
+   "lemmata": [
+    "bonus"
+   ]
+  },
+  {
+   "id": "l34-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "optimus",
+   "angabe": "optimus, a, um",
+   "de": "der beste, sehr gut",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "beste",
+    "bester",
+    "am besten"
+   ],
+   "lemmata": [
+    "bonus"
+   ]
+  },
+  {
+   "id": "l34-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "plurimi",
+   "angabe": "plurimi, ae, a",
+   "de": "sehr viele, die meisten",
+   "wortart": "adjektiv",
+   "lemmata": [
+    "multus"
+   ]
+  },
+  {
+   "id": "l34-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "portus",
+   "angabe": "portus, portus m.",
+   "de": "Hafen",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "portus",
+    "gen": "portus",
+    "genus": "m",
+    "klasse": "4"
+   }
+  },
+  {
+   "id": "l34-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "diversus",
+   "angabe": "diversus, a, um",
+   "de": "verschieden",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "diversus",
+    "f": "diversa",
+    "n": "diversum",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l34-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "lingua",
+   "angabe": "lingua, linguae f.",
+   "de": "Zunge, Sprache",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "lingua",
+    "gen": "linguae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l34-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "superior",
+   "angabe": "superior, superius (n), Gen. superioris",
+   "de": "der frühere, der weiter oben gelegene",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "früher",
+    "frühere",
+    "oberer",
+    "höher"
+   ]
+  },
+  {
+   "id": "l34-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "emere",
+   "angabe": "emere, emo, emi, emptum",
+   "de": "kaufen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "emo",
+    "perf": "emi",
+    "ppp": "emptum"
+   },
+   "frage": "emere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "emere",
+    "praes": "emo",
+    "perf": "emi",
+    "ppp": "emptum"
+   }
+  },
+  {
+   "id": "l34-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "etiam",
+   "angabe": "etiam",
+   "de": "auch, sogar; beim Komparativ: noch",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "noch"
+   ]
+  },
+  {
+   "id": "l34-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "constare",
+   "angabe": "constare, consto, constiti",
+   "de": "feststehen, kosten",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "consto",
+    "perf": "constiti"
+   },
+   "frage": "constare",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "constare",
+    "praes": "consto",
+    "perf": "constiti"
+   }
+  },
+  {
+   "id": "l34-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "magno constare",
+   "angabe": "magno constare",
+   "de": "viel kosten",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "teuer sein"
+   ],
+   "lemmata": [
+    "magnus",
+    "constare"
+   ]
+  },
+  {
+   "id": "l34-012",
+   "nr": 12,
+   "portion": 1,
+   "lemma": "maior",
+   "angabe": "maior, maius (n), Gen. maioris",
+   "de": "größer",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "älter"
+   ],
+   "lemmata": [
+    "magnus"
+   ]
+  },
+  {
+   "id": "l34-013",
+   "nr": 13,
+   "portion": 1,
+   "lemma": "usus",
+   "angabe": "usus, usus m.",
+   "de": "Nutzen, Gebrauch",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "usus",
+    "gen": "usus",
+    "genus": "m",
+    "klasse": "4"
+   }
+  },
+  {
+   "id": "l34-014",
+   "nr": 14,
+   "portion": 1,
+   "lemma": "usui esse",
+   "angabe": "usui esse + Dat.",
+   "de": "von Nutzen sein",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "nützen",
+    "nützlich sein"
+   ],
+   "lemmata": [
+    "usus",
+    "esse"
+   ]
+  },
+  {
+   "id": "l34-015",
+   "nr": 15,
+   "portion": 1,
+   "lemma": "consulere",
+   "angabe": "consulere, consulo, consului, consultum",
+   "de": "m. Akk.: befragen; de m. Abl.: beraten (über); m. Dat.: sorgen für; in m. Akk.: Maßnahmen ergreifen gegen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "consulo",
+    "perf": "consului",
+    "ppp": "consultum"
+   },
+   "frage": "consulere",
+   "akzeptiert": [
+    "befragen",
+    "beraten",
+    "sorgen für",
+    "maßnahmen ergreifen gegen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "consulere",
+    "praes": "consulo",
+    "perf": "consului",
+    "ppp": "consultum"
+   }
+  },
+  {
+   "id": "l34-016",
+   "nr": 16,
+   "portion": 1,
+   "lemma": "sumere",
+   "angabe": "sumere, sumo, sumpsi, sumptum",
+   "de": "nehmen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "sumo",
+    "perf": "sumpsi",
+    "ppp": "sumptum"
+   },
+   "frage": "sumere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "sumere",
+    "praes": "sumo",
+    "perf": "sumpsi",
+    "ppp": "sumptum"
+   }
+  },
+  {
+   "id": "l34-017",
+   "nr": 17,
+   "portion": 2,
+   "lemma": "pretium",
+   "angabe": "pretium, pretii n.",
+   "de": "Preis, Wert, Geld",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "pretium",
+    "gen": "pretii",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l34-018",
+   "nr": 18,
+   "portion": 2,
+   "lemma": "magno pretio emere",
+   "angabe": "magno pretio emere",
+   "de": "(für einen hohen Preis =) teuer kaufen",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "teuer kaufen"
+   ],
+   "lemmata": [
+    "magnus",
+    "pretium",
+    "emere"
+   ]
+  },
+  {
+   "id": "l34-019",
+   "nr": 19,
+   "portion": 2,
+   "lemma": "magno pretio vendere",
+   "angabe": "magno pretio vendere, vendo, vendidi, venditum",
+   "de": "(für einen hohen Preis =) teuer verkaufen",
+   "wortart": "wendung",
+   "frage": "magno pretio vendere",
+   "akzeptiert": [
+    "teuer verkaufen"
+   ],
+   "lemmata": [
+    "magnus",
+    "pretium",
+    "vendere"
+   ]
+  },
+  {
+   "id": "l34-020",
+   "nr": 20,
+   "portion": 2,
+   "lemma": "maximus",
+   "angabe": "maximus, a, um",
+   "de": "der größte, sehr groß",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "größte",
+    "größter",
+    "am größten"
+   ],
+   "lemmata": [
+    "magnus"
+   ]
+  },
+  {
+   "id": "l34-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "honori esse",
+   "angabe": "honori esse + Dat.",
+   "de": "jemandem Ehre verschaffen",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "ehre verschaffen",
+    "zur ehre gereichen",
+    "ehre bringen"
+   ],
+   "lemmata": [
+    "honor",
+    "esse"
+   ]
+  },
+  {
+   "id": "l34-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "scilicet",
+   "angabe": "scilicet (Adv)",
+   "de": "selbstverständlich",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "natürlich",
+    "freilich"
+   ]
+  },
+  {
+   "id": "l34-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "curae esse",
+   "angabe": "curae esse + Dat.",
+   "de": "jemandem Sorge bereiten, jemandem wichtig sein",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "sorge bereiten",
+    "wichtig sein",
+    "am herzen liegen"
+   ],
+   "lemmata": [
+    "cura",
+    "esse"
+   ]
+  },
+  {
+   "id": "l34-024",
+   "nr": 24,
+   "portion": 2,
+   "lemma": "minor",
+   "angabe": "minor, minus (n), Gen. minoris",
+   "de": "kleiner, geringer",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "jünger"
+   ],
+   "lemmata": [
+    "parvus"
+   ]
+  },
+  {
+   "id": "l34-025",
+   "nr": 25,
+   "portion": 2,
+   "lemma": "manus manum lavat",
+   "angabe": "manus manum lavat",
+   "de": "eine Hand wäscht die andere",
+   "wortart": "wendung",
+   "lemmata": [
+    "manus",
+    "lavare"
+   ]
+  },
+  {
+   "id": "l34-026",
+   "nr": 26,
+   "portion": 2,
+   "lemma": "lavare",
+   "angabe": "lavare, lavo, lavavi, lautum",
+   "de": "waschen, reinigen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "lavo",
+    "perf": "lavavi",
+    "ppp": "lautum"
+   },
+   "frage": "lavare",
+   "akzeptiert": [
+    "baden"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "lavare",
+    "praes": "lavo",
+    "perf": "lavavi",
+    "ppp": "lautum"
+   }
+  },
+  {
+   "id": "l34-027",
+   "nr": 27,
+   "portion": 2,
+   "lemma": "optare",
+   "angabe": "optare, opto, optavi, optatum",
+   "de": "wünschen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "opto",
+    "perf": "optavi",
+    "ppp": "optatum"
+   },
+   "frage": "optare",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "optare",
+    "praes": "opto",
+    "perf": "optavi",
+    "ppp": "optatum"
+   }
+  },
+  {
+   "id": "l34-028",
+   "nr": 28,
+   "portion": 2,
+   "lemma": "quippe",
+   "angabe": "quippe",
+   "de": "freilich",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "nämlich",
+    "ja",
+    "natürlich"
+   ]
+  },
+  {
+   "id": "l34-029",
+   "nr": 29,
+   "portion": 2,
+   "lemma": "minimus",
+   "angabe": "minimus, a, um",
+   "de": "der kleinste, sehr klein",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "kleinste",
+    "kleinster",
+    "am kleinsten",
+    "geringste"
+   ],
+   "lemmata": [
+    "parvus"
+   ],
+   "hinweis": "Im Lernset steht „der kleiniste“."
+  },
+  {
+   "id": "l34-030",
+   "nr": 30,
+   "portion": 2,
+   "lemma": "vehere",
+   "angabe": "vehere, veho, vexi, vectum",
+   "de": "fahren, tragen, ziehen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "veho",
+    "perf": "vexi",
+    "ppp": "vectum"
+   },
+   "frage": "vehere",
+   "akzeptiert": [
+    "transportieren",
+    "befördern"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "vehere",
+    "praes": "veho",
+    "perf": "vexi",
+    "ppp": "vectum"
+   }
+  },
+  {
+   "id": "l34-031",
+   "nr": 31,
+   "portion": 2,
+   "lemma": "maxime",
+   "angabe": "maxime",
+   "de": "am meisten, besonders",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "sehr"
+   ],
+   "lemmata": [
+    "magnus"
+   ]
+  },
+  {
+   "id": "l34-032",
+   "nr": 32,
+   "portion": 2,
+   "lemma": "plures",
+   "angabe": "plures, a",
+   "de": "mehr",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "mehrere"
+   ],
+   "lemmata": [
+    "multus"
+   ]
+  }
+ ],
+ "formen_im_satz": [
+  {
+   "id": "l34-s01",
+   "satz": "Haec amphora tibi usui erit.",
+   "lemmata": [
+    "hic",
+    "amphora",
+    "tu",
+    "usus",
+    "esse"
+   ],
+   "markiert": 3,
+   "lemma": "usus",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    4
+   ],
+   "funktion": "Dativ des Zwecks (wozu?)",
+   "distraktoren": [
+    "Dativ des Vorteils (wem?)",
+    "Dativobjekt",
+    "Ablativ des Mittels"
+   ],
+   "erklaerung": "usui esse: „zum Nutzen sein“ = von Nutzen sein (Dativ des Zwecks: wozu?). tibi ist dazu der Dativ des Vorteils (wem?).",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l34-s02",
+   "satz": "Nova navis Crasso magno honori est.",
+   "lemmata": [
+    "novus",
+    "navis",
+    "Crassus",
+    "magnus",
+    "honor",
+    "esse"
+   ],
+   "markiert": 4,
+   "lemma": "honor",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    5
+   ],
+   "funktion": "Dativ des Zwecks (wozu?)",
+   "distraktoren": [
+    "Dativ des Vorteils (wem?)",
+    "Dativobjekt",
+    "Ablativ des Mittels"
+   ],
+   "erklaerung": "honori esse: zur Ehre gereichen (Dativ des Zwecks). Crasso ist der Dativ des Vorteils: wem? – dem Crassus.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "honor",
+    "honos"
+   ]
+  },
+  {
+   "id": "l34-s03",
+   "satz": "Hae merces amico meo usui sunt.",
+   "lemmata": [
+    "hic",
+    "merx",
+    "amicus",
+    "meus",
+    "usus",
+    "esse"
+   ],
+   "markiert": 2,
+   "lemma": "amicus",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    5
+   ],
+   "funktion": "Dativ des Vorteils (wem?)",
+   "distraktoren": [
+    "Dativ des Zwecks (wozu?)",
+    "Dativobjekt",
+    "Ablativ des Mittels"
+   ],
+   "erklaerung": "amico kann für sich Dativ oder Ablativ sein. Neben usui sunt fragt man: wem nützen die Waren? – meinem Freund (Dativ des Vorteils).",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "formgleich": "Dat. oder Abl. Sg.; im Satz nur Dativ vertretbar"
+  },
+  {
+   "id": "l34-s04",
+   "satz": "Merx mea melior est quam tua.",
+   "lemmata": [
+    "merx",
+    "meus",
+    "bonus",
+    "esse",
+    "quam",
+    "tuus"
+   ],
+   "markiert": 2,
+   "lemma": "bonus",
+   "bestimmung": {
+    "kasus": "Nom",
+    "numerus": "Sg",
+    "genus": "f",
+    "grad": "Komp"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikatsnomen",
+   "distraktoren": [
+    "Attribut",
+    "Subjekt",
+    "Akkusativobjekt"
+   ],
+   "erklaerung": "melior ist der unregelmäßige Komparativ von bonus (bonus – melior – optimus). Er stimmt in Kasus, Numerus und Genus mit merx überein und bildet mit est das Prädikat; quam tua: als deine.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "bonus",
+    "melior"
+   ]
+  },
+  {
+   "id": "l34-s05",
+   "satz": "Crassus plures merces vendit quam Croesus.",
+   "lemmata": [
+    "Crassus",
+    "multus",
+    "merx",
+    "vendere",
+    "quam",
+    "Croesus"
+   ],
+   "markiert": 1,
+   "lemma": "multus",
+   "bestimmung": {
+    "kasus": "Akk",
+    "numerus": "Pl",
+    "genus": "f",
+    "grad": "Komp"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Prädikatsnomen",
+    "Subjekt",
+    "Adverbiale"
+   ],
+   "erklaerung": "plures: unregelmäßiger Komparativ zu multi (multi – plures – plurimi), Akk. Pl. f, übereinstimmend mit merces.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "multus",
+    "plures"
+   ]
+  },
+  {
+   "id": "l34-s06",
+   "satz": "In portu Ephesi navis Crassi maxima est.",
+   "lemmata": [
+    "in",
+    "portus",
+    "Ephesus",
+    "navis",
+    "Crassus",
+    "magnus",
+    "esse"
+   ],
+   "markiert": 5,
+   "lemma": "magnus",
+   "bestimmung": {
+    "kasus": "Nom",
+    "numerus": "Sg",
+    "genus": "f",
+    "grad": "Sup"
+   },
+   "bezugswort": [
+    3
+   ],
+   "funktion": "Prädikatsnomen",
+   "distraktoren": [
+    "Attribut",
+    "Subjekt",
+    "Ablativ des Vergleichs"
+   ],
+   "erklaerung": "maxima: Superlativ von magnus (magnus – maior – maximus), „die größte“ oder „sehr groß“; mit est Prädikatsnomen zu navis.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "magnus",
+    "maximus"
+   ]
+  },
+  {
+   "id": "l34-s07",
+   "satz": "Vinum optimum magno constat.",
+   "lemmata": [
+    "vinum",
+    "bonus",
+    "magnus",
+    "constare"
+   ],
+   "markiert": 1,
+   "lemma": "bonus",
+   "bestimmung": {
+    "kasus": "Nom",
+    "numerus": "Sg",
+    "genus": "n",
+    "grad": "Sup"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Prädikatsnomen",
+    "Akkusativobjekt",
+    "Adverbiale"
+   ],
+   "erklaerung": "optimum: Superlativ von bonus, Nom. Sg. n wie vinum (der Akkusativ wäre formgleich; vinum ist Subjekt zu constat). magno constare: viel kosten.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "bonus",
+    "optimus"
+   ]
+  },
+  {
+   "id": "l34-s08",
+   "satz": "Mercatores merces navibus maioribus vehunt.",
+   "lemmata": [
+    "mercator",
+    "merx",
+    "navis",
+    "magnus",
+    "vehere"
+   ],
+   "markiert": 3,
+   "lemma": "magnus",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Pl",
+    "genus": "f",
+    "grad": "Komp"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Ablativ des Vergleichs",
+    "Prädikatsnomen",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "maioribus: Komparativ von magnus. Dativ und Ablativ Plural sind formgleich; navibus („mit Schiffen“, Ablativ des Mittels) entscheidet: Ablativ.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "formgleich": "Dat. oder Abl. Pl.; im Satz nur Ablativ vertretbar",
+   "lexem_akzeptiert": [
+    "magnus",
+    "maior"
+   ]
+  },
+  {
+   "id": "l34-s09",
+   "satz": "Hae merces minimo pretio constant.",
+   "lemmata": [
+    "hic",
+    "merx",
+    "parvus",
+    "pretium",
+    "constare"
+   ],
+   "markiert": 2,
+   "lemma": "parvus",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Sg",
+    "genus": "n",
+    "grad": "Sup"
+   },
+   "bezugswort": [
+    3
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Ablativ des Vergleichs",
+    "Dativ des Zwecks (wozu?)",
+    "Prädikatsnomen"
+   ],
+   "erklaerung": "minimo: Superlativ von parvus (parvus – minor – minimus), Abl. Sg. n wie pretio; minimo pretio constare: sehr wenig kosten (Gegenstück zu magno constare).",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "formgleich": "Dat. oder Abl. Sg.; im Satz nur Ablativ vertretbar",
+   "lexem_akzeptiert": [
+    "parvus",
+    "minimus"
+   ]
+  },
+  {
+   "id": "l34-s10",
+   "satz": "Crassus filio optimum consilium dat.",
+   "lemmata": [
+    "Crassus",
+    "filius",
+    "bonus",
+    "consilium",
+    "dare"
+   ],
+   "markiert": 1,
+   "lemma": "filius",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    4
+   ],
+   "funktion": "Dativobjekt",
+   "distraktoren": [
+    "Dativ des Zwecks (wozu?)",
+    "Ablativ des Mittels",
+    "Ablativ des Vergleichs"
+   ],
+   "erklaerung": "filio kann für sich Dativ oder Ablativ sein. dare verlangt ein Dativobjekt: wem gibt Crassus einen Rat? – dem Sohn.",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "formgleich": "Dat. oder Abl. Sg.; im Satz nur Dativ vertretbar"
+  },
+  {
+   "id": "l34-s11",
+   "satz": "Filius patri maximae curae est.",
+   "lemmata": [
+    "filius",
+    "pater",
+    "magnus",
+    "cura",
+    "esse"
+   ],
+   "markiert": 3,
+   "lemma": "cura",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    4
+   ],
+   "funktion": "Dativ des Zwecks (wozu?)",
+   "distraktoren": [
+    "Dativ des Vorteils (wem?)",
+    "Subjekt",
+    "Genitivus partitivus (Teilungsgenitiv)"
+   ],
+   "erklaerung": "curae kann Gen. Sg., Dat. Sg. oder Nom. Pl. sein. Mit est: curae esse = Sorge bereiten, wichtig sein (Dativ des Zwecks). patri ist der Dativ des Vorteils (wem?).",
+   "eingefuehrt": "L34 G",
+   "gegenlesen": "offen",
+   "formgleich": "Gen. Sg., Dat. Sg. oder Nom. Pl.; im Satz nur Dativ vertretbar"
+  },
+  {
+   "id": "l34-s12",
+   "satz": "Nihil mihi carius est patria.",
+   "lemmata": [
+    "nihil",
+    "ego",
+    "carus",
+    "esse",
+    "patria"
+   ],
+   "markiert": 4,
+   "lemma": "patria",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Ablativ des Vergleichs",
+   "distraktoren": [
+    "Ablativ des Mittels",
+    "Subjekt",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "Ablativ des Vergleichs nach dem Komparativ carius: „als das Vaterland“; gleichwertig ist quam patria.",
+   "eingefuehrt": "L33 G",
+   "gegenlesen": "offen",
+   "formgleich": "Nom. oder Abl. Sg.; im Satz nur Ablativ vertretbar"
+  }
+ ],
+ "episode": {
+  "station": "Ephesus",
+  "titel": "Duo mercatores",
+  "ort_de": "Ephesos, Hafen",
+  "zeit": "zur Zeit Hadrians (2. Jh. n. Chr.)",
+  "kultur": "In portu Ephesi mercatores ex multis terris merces vendunt.",
+  "kultur_lemmata": [
+   "in",
+   "portus",
+   "Ephesus",
+   "mercator",
+   "ex",
+   "multus",
+   "terra",
+   "merx",
+   "vendere"
+  ],
+  "abschnitte": [
+   {
+    "text": "Marcus, filius Crassi, in portu Ephesi est. Pater ei dixit: „Eme vinum, quod nobis maximo usui erit!“",
+    "lemmata": [
+     "Marcus",
+     "filius",
+     "Crassus",
+     "in",
+     "portus",
+     "Ephesus",
+     "esse",
+     "pater",
+     "is",
+     "dicere",
+     "emere",
+     "vinum",
+     "qui",
+     "nos",
+     "magnus",
+     "usus",
+     "esse"
+    ],
+    "entscheidung": {
+     "frage": "Was soll Marcus kaufen?",
+     "optionen": [
+      "Wein, der ihnen sehr großen Nutzen bringt",
+      "den billigsten Wein im Hafen",
+      "Wein für den Kaufmann Croesus"
+     ],
+     "richtig": 0,
+     "begruendung": "maximo usui esse: von sehr großem Nutzen sein (Dativ des Zwecks); nobis: für uns (Dativ des Vorteils)."
+    }
+   },
+   {
+    "text": "Duo mercatores vinum vendunt. Primus dicit: „Vinum meum optimum est, sed magno constat.“ Alter dicit: „Vinum meum melius non est, sed minore pretio constat; et amphorae meae maiores sunt.“",
+    "lemmata": [
+     "duo",
+     "mercator",
+     "vinum",
+     "vendere",
+     "primus",
+     "dicere",
+     "vinum",
+     "meus",
+     "bonus",
+     "esse",
+     "sed",
+     "magnus",
+     "constare",
+     "alter",
+     "dicere",
+     "vinum",
+     "meus",
+     "bonus",
+     "non",
+     "esse",
+     "sed",
+     "parvus",
+     "pretium",
+     "constare",
+     "et",
+     "amphora",
+     "meus",
+     "magnus",
+     "esse"
+    ],
+    "entscheidung": {
+     "frage": "Welche Aussage stimmt?",
+     "optionen": [
+      "Der zweite Händler hat die größeren Amphoren.",
+      "Der zweite Händler hat den besseren Wein.",
+      "Der Wein des ersten Händlers kostet wenig."
+     ],
+     "richtig": 0,
+     "begruendung": "maiores: Komparativ von magnus (größer). melius non est: ist nicht besser. magno constat: kostet viel; minore pretio: zu einem geringeren Preis."
+    }
+   },
+   {
+    "text": "Marcus dubitat: „Quid nobis maiori usui erit: vinum optimum an amphorae maiores?“",
+    "lemmata": [
+     "Marcus",
+     "dubitare",
+     "quis",
+     "nos",
+     "magnus",
+     "usus",
+     "esse",
+     "vinum",
+     "bonus",
+     "an",
+     "amphora",
+     "magnus"
+    ],
+    "entscheidung": {
+     "frage": "Wofür entscheidest du dich für Marcus?",
+     "optionen": [
+      "Er kauft den besten Wein beim ersten Händler.",
+      "Er kauft die größeren Amphoren beim zweiten Händler."
+     ],
+     "richtig": null,
+     "begruendung": "Beide Entscheidungen lassen sich begründen. In der Station Augusta Treverorum (L37) kommt sie wieder.",
+     "wahl": "s1"
+    }
+   }
+  ],
+  "gegenlesen": "offen"
+ }
+}

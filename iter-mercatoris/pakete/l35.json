@@ -1,0 +1,1072 @@
+{
+ "lektion": 35,
+ "lehrwerk": "prima.nova",
+ "grammatik": "Indefinitpronomen (ali)quis; Genitiv der Zugehörigkeit; Genitivus partitivus",
+ "quelle": "Lernset L35 (Ausdruck eines Online-Lernsets), 32 Einträge",
+ "portionen": {
+  "1": "Einträge 1–18",
+  "2": "Einträge 19–32"
+ },
+ "wortschatz": [
+  {
+   "id": "l35-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "aliquis",
+   "angabe": "aliquis, aliquid (Gen. alicuius usw.)",
+   "de": "(irgend)jemand",
+   "wortart": "pronomen",
+   "akzeptiert": [
+    "irgendetwas",
+    "etwas",
+    "irgendwer"
+   ],
+   "lemmata": [
+    "aliquid"
+   ],
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "aliquis"
+   }
+  },
+  {
+   "id": "l35-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "ubi terrarum",
+   "angabe": "ubī terrārum?",
+   "de": "wo in aller Welt?",
+   "wortart": "wendung",
+   "lemmata": [
+    "ubi",
+    "terra"
+   ]
+  },
+  {
+   "id": "l35-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "quid novi",
+   "angabe": "quid novī?",
+   "de": "was an Neuigkeiten?",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "was gibt es neues",
+    "was gibts neues",
+    "was neues",
+    "was gibt es neues?",
+    "welche neuigkeiten"
+   ],
+   "lemmata": [
+    "quis",
+    "novus"
+   ]
+  },
+  {
+   "id": "l35-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "ob",
+   "angabe": "ob Präp. m. Akk.",
+   "de": "wegen; für",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l35-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "quis vestrum",
+   "angabe": "quis vestrum?",
+   "de": "wer von euch?",
+   "wortart": "wendung",
+   "lemmata": [
+    "quis",
+    "vos"
+   ]
+  },
+  {
+   "id": "l35-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "noscere",
+   "angabe": "nōscere, nōscō, nōvī, nōtum",
+   "de": "erkennen, kennenlernen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "nōscō",
+    "perf": "nōvī",
+    "ppp": "nōtum"
+   },
+   "frage": "nōscere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "nōscere",
+    "praes": "nōscō",
+    "perf": "nōvī",
+    "ppp": "nōtum"
+   }
+  },
+  {
+   "id": "l35-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "novisse",
+   "angabe": "nō(vi)sse, nōvī Perf.",
+   "de": "kennen, wissen",
+   "wortart": "verb",
+   "frage": "nō(vi)sse (Perf.)"
+  },
+  {
+   "id": "l35-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "nomine",
+   "angabe": "nōmine",
+   "de": "namens, mit Namen",
+   "wortart": "wendung",
+   "lemmata": [
+    "nomen"
+   ]
+  },
+  {
+   "id": "l35-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "cenare",
+   "angabe": "cēnāre, cēnō",
+   "de": "essen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cēnō"
+   },
+   "frage": "cēnāre",
+   "akzeptiert": [
+    "speisen",
+    "zu abend essen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "cēnāre",
+    "praes": "cēnō"
+   }
+  },
+  {
+   "id": "l35-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "recte",
+   "angabe": "rēctē Adv.",
+   "de": "geradeaus, richtig, zu Recht",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l35-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "multos annos",
+   "angabe": "multōs annōs",
+   "de": "viele Jahre (lang) (wie lange?)",
+   "wortart": "wendung",
+   "lemmata": [
+    "multus",
+    "annus"
+   ]
+  },
+  {
+   "id": "l35-012",
+   "nr": 12,
+   "portion": 1,
+   "lemma": "praeesse",
+   "angabe": "praeesse, praesum, praefuī m. Dat.",
+   "de": "an der Spitze stehen, leiten",
+   "wortart": "verb",
+   "frage": "praeesse (m. Dat.)",
+   "stammformen": {
+    "praes": "praesum",
+    "perf": "praefuī"
+   },
+   "morph": {
+    "wa": "verb",
+    "klasse": "esse",
+    "inf": "praeesse",
+    "praes": "praesum",
+    "perf": "praefuī",
+    "praefix": "prae",
+    "passiv": false
+   }
+  },
+  {
+   "id": "l35-013",
+   "nr": 13,
+   "portion": 1,
+   "lemma": "inde",
+   "angabe": "inde Adv.",
+   "de": "von dort; darauf; deshalb",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "daher",
+    "dann"
+   ]
+  },
+  {
+   "id": "l35-014",
+   "nr": 14,
+   "portion": 1,
+   "lemma": "genus",
+   "angabe": "genus, generis n.",
+   "de": "Abstammung, Art, Geschlecht",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "herkunft",
+    "gattung"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "genus",
+    "gen": "generis",
+    "genus": "n",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l35-015",
+   "nr": 15,
+   "portion": 1,
+   "lemma": "ingenium",
+   "angabe": "ingenium",
+   "de": "Begabung, Talent",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "verstand",
+    "charakter"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "ingenium",
+    "gen": "ingeniī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l35-016",
+   "nr": 16,
+   "portion": 1,
+   "lemma": "egregius",
+   "angabe": "ēgregius, a, um",
+   "de": "ausgezeichnet, hervorragend",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "ēgregius",
+    "f": "ēgregia",
+    "n": "ēgregium",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l35-017",
+   "nr": 17,
+   "portion": 1,
+   "lemma": "pertinere",
+   "angabe": "pertinēre, pertineō (ad m. Akk.)",
+   "de": "betreffen, gehören (zu), sich erstrecken (bis)",
+   "wortart": "verb",
+   "frage": "pertinēre (ad m. Akk.)",
+   "stammformen": {
+    "praes": "pertineō"
+   },
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "pertinēre",
+    "praes": "pertineō"
+   }
+  },
+  {
+   "id": "l35-018",
+   "nr": 18,
+   "portion": 1,
+   "lemma": "quid ad rem pertinet",
+   "angabe": "quid ad rem pertinet?",
+   "de": "was tut das zur Sache?",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "was hat das mit der sache zu tun",
+    "was hat das damit zu tun"
+   ],
+   "lemmata": [
+    "quis",
+    "ad",
+    "res",
+    "pertinere"
+   ]
+  },
+  {
+   "id": "l35-019",
+   "nr": 19,
+   "portion": 2,
+   "lemma": "non modo sed etiam",
+   "angabe": "nōn modo ... sed etiam",
+   "de": "nicht nur ... sondern auch",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "nicht nur sondern auch"
+   ],
+   "lemmata": [
+    "non",
+    "modo",
+    "sed",
+    "etiam"
+   ]
+  },
+  {
+   "id": "l35-020",
+   "nr": 20,
+   "portion": 2,
+   "lemma": "militaris",
+   "angabe": "mīlitāris, e",
+   "de": "Kriegs-, militärisch",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "mīlitāris",
+    "f": "mīlitāris",
+    "n": "mīlitāre",
+    "gen": "mīlitāris",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l35-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "otium",
+   "angabe": "ōtium",
+   "de": "freie Zeit, Ruhe (von berufl. Tätigkeit)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "muße",
+    "freizeit"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "ōtium",
+    "gen": "ōtiī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l35-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "sumptus",
+   "angabe": "sūmptus, sūmptūs m",
+   "de": "der Aufwand, die Kosten",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "ausgaben"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "sūmptus",
+    "gen": "sūmptūs",
+    "genus": "m",
+    "klasse": "4"
+   }
+  },
+  {
+   "id": "l35-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "sumptus facere",
+   "angabe": "sūmptūs facere",
+   "de": "Ausgaben tätigen",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "geld ausgeben",
+    "ausgaben machen",
+    "aufwand treiben",
+    "kosten verursachen"
+   ],
+   "lemmata": [
+    "sumptus",
+    "facere"
+   ]
+  },
+  {
+   "id": "l35-024",
+   "nr": 24,
+   "portion": 2,
+   "lemma": "varius",
+   "angabe": "varius, a, um",
+   "de": "bunt, verschieden, vielfältig",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "varius",
+    "f": "varia",
+    "n": "varium",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l35-025",
+   "nr": 25,
+   "portion": 2,
+   "lemma": "voluptas",
+   "angabe": "voluptās, voluptātis f",
+   "de": "Lust, Vergnügen",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "genuss",
+    "freude"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "voluptās",
+    "gen": "voluptātis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l35-026",
+   "nr": 26,
+   "portion": 2,
+   "lemma": "multum",
+   "angabe": "multum Adv.",
+   "de": "sehr, viel",
+   "wortart": "wendung",
+   "lemmata": [
+    "multus"
+   ]
+  },
+  {
+   "id": "l35-027",
+   "nr": 27,
+   "portion": 2,
+   "lemma": "solere",
+   "angabe": "solēre, soleō (m. Inf.)",
+   "de": "gewöhnlich etw. tun, gewohnt sein",
+   "wortart": "verb",
+   "frage": "solēre (m. Inf.)",
+   "stammformen": {
+    "praes": "soleō"
+   },
+   "akzeptiert": [
+    "pflegen",
+    "gewöhnlich tun"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "e",
+    "inf": "solēre",
+    "praes": "soleō"
+   }
+  },
+  {
+   "id": "l35-028",
+   "nr": 28,
+   "portion": 2,
+   "lemma": "Asia",
+   "angabe": "Asia",
+   "de": "Asien (röm. Provinz)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "asia",
+    "kleinasien"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "Asia",
+    "gen": "Asiae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l35-029",
+   "nr": 29,
+   "portion": 2,
+   "lemma": "Lucullus",
+   "angabe": "Lūcullus",
+   "de": "Lukull (röm. Feldherr und Politiker)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "lucullus",
+    "lukullus"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "Lūcullus",
+    "gen": "Lūcullī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l35-030",
+   "nr": 30,
+   "portion": 2,
+   "lemma": "quaestor",
+   "angabe": "quaestor, ōris m",
+   "de": "Quästor (röm. Beamter, verantwortlich für die Staatskasse)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "quaestor",
+    "questor"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "quaestor",
+    "gen": "quaestōris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l35-031",
+   "nr": 31,
+   "portion": 2,
+   "lemma": "aedilis",
+   "angabe": "aedīlis, is m",
+   "de": "Ädil (röm. Polizeibeamter)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "aedil"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "aedīlis",
+    "gen": "aedīlis",
+    "genus": "m",
+    "klasse": "3-misch"
+   }
+  },
+  {
+   "id": "l35-032",
+   "nr": 32,
+   "portion": 2,
+   "lemma": "praetor",
+   "angabe": "praetor, ōris m",
+   "de": "Prätor (röm. Beamter, zuständig für das Rechtswesen)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "praetor"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "praetor",
+    "gen": "praetōris",
+    "genus": "m",
+    "klasse": "3"
+   }
+  }
+ ],
+ "formen_im_satz": [
+  {
+   "id": "l35-s01",
+   "satz": "Lucullus multum pecuniae habet.",
+   "lemmata": [
+    "Lucullus",
+    "multum",
+    "pecunia",
+    "habere"
+   ],
+   "markiert": 2,
+   "lemma": "pecunia",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Genitivus partitivus (Teilungsgenitiv)",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Dativ des Zwecks (wozu?)",
+    "Subjekt"
+   ],
+   "erklaerung": "multum pecuniae: „viel an Geld“ = viel Geld. pecuniae hängt von multum ab und nennt das Ganze, von dem ein Teil gemeint ist.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "formgleich": "Gen. Sg., Dat. Sg. oder Nom. Pl.; im Satz nur Genitiv vertretbar"
+  },
+  {
+   "id": "l35-s02",
+   "satz": "Audivistine aliquid novi?",
+   "lemmata": [
+    "audire",
+    "aliquis",
+    "novus"
+   ],
+   "markiert": 2,
+   "lemma": "novus",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "n"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Genitivus partitivus (Teilungsgenitiv)",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Subjekt",
+    "Prädikatsnomen"
+   ],
+   "erklaerung": "aliquid novi: „etwas an Neuem“ = etwas Neues. novi ist Gen. Sg. n und hängt von aliquid ab.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "formgleich": "Gen. Sg. m/n oder Nom. Pl. m; im Satz nur Genitiv vertretbar"
+  },
+  {
+   "id": "l35-s03",
+   "satz": "Si quid novi audivisti, narra!",
+   "lemmata": [
+    "si",
+    "aliquis",
+    "novus",
+    "audire",
+    "narrare"
+   ],
+   "markiert": 1,
+   "lemma": "aliquis",
+   "bestimmung": {
+    "kasus": "Akk",
+    "numerus": "Sg",
+    "genus": "n"
+   },
+   "bezugswort": [
+    3
+   ],
+   "funktion": "Akkusativobjekt",
+   "distraktoren": [
+    "Subjekt",
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Prädikatsnomen"
+   ],
+   "erklaerung": "Nach si, nisi, num und ne fällt ali- weg: si quid = wenn (irgend)etwas. Lernform: aliquis, aliquid. quid ist Akkusativobjekt zu audivisti; novi ist davon abhängiger Genitivus partitivus.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "variante": "ohne ali",
+   "lexem_akzeptiert": [
+    "aliquis",
+    "aliquid"
+   ]
+  },
+  {
+   "id": "l35-s04",
+   "satz": "Mercatoris boni est merces bene vendere.",
+   "lemmata": [
+    "mercator",
+    "bonus",
+    "esse",
+    "merx",
+    "bene",
+    "vendere"
+   ],
+   "markiert": 0,
+   "lemma": "mercator",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Genitiv der Zugehörigkeit (bei esse)",
+   "distraktoren": [
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Subjekt",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "Genitiv bei esse: „Es ist Kennzeichen (Sache, Aufgabe) eines guten Kaufmanns, …“. Subjekt ist der Infinitiv merces bene vendere, nicht der Genitiv.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s05",
+   "satz": "Haec villa patris est.",
+   "lemmata": [
+    "hic",
+    "villa",
+    "pater",
+    "esse"
+   ],
+   "markiert": 2,
+   "lemma": "pater",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    3
+   ],
+   "funktion": "Genitiv der Zugehörigkeit (bei esse)",
+   "distraktoren": [
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Subjekt",
+    "Dativ des Vorteils (wem?)"
+   ],
+   "erklaerung": "Genitiv bei esse im Sinn des Besitzes: „Diese Villa gehört dem Vater.“",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s06",
+   "satz": "Quis vestrum Lucullum novit?",
+   "lemmata": [
+    "quis",
+    "vos",
+    "Lucullus",
+    "novisse"
+   ],
+   "markiert": 1,
+   "lemma": "vos",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Pl"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Genitivus partitivus (Teilungsgenitiv)",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Akkusativobjekt",
+    "Subjekt"
+   ],
+   "erklaerung": "vestrum: Genitiv Plural von vos in partitiver Bedeutung: „wer von euch?“ (L35: quis vestrum?).",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s07",
+   "satz": "Lucullus multos annos provinciae Asiae praefuit.",
+   "lemmata": [
+    "Lucullus",
+    "multus",
+    "annus",
+    "provincia",
+    "Asia",
+    "praeesse"
+   ],
+   "markiert": 3,
+   "lemma": "provincia",
+   "bestimmung": {
+    "kasus": "Dat",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    5
+   ],
+   "funktion": "Dativobjekt",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "praeesse steht mit Dativ: an der Spitze von etwas stehen. provinciae ist formgleich mit Gen. Sg. und Nom. Pl.; praefuit entscheidet.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "formgleich": "Gen. Sg., Dat. Sg. oder Nom. Pl.; im Satz nur Dativ vertretbar"
+  },
+  {
+   "id": "l35-s08",
+   "satz": "Lucullus non modo praetor, sed etiam imperator egregius fuit.",
+   "lemmata": [
+    "Lucullus",
+    "non",
+    "modo",
+    "praetor",
+    "sed",
+    "etiam",
+    "imperator",
+    "egregius",
+    "esse"
+   ],
+   "markiert": 7,
+   "lemma": "egregius",
+   "bestimmung": {
+    "kasus": "Nom",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    6
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Prädikatsnomen",
+    "Subjekt",
+    "Adverbiale"
+   ],
+   "erklaerung": "egregius stimmt in Kasus, Numerus und Genus mit imperator überein (Attribut). imperator egregius bildet mit fuit das Prädikat: „ein hervorragender Feldherr“.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s09",
+   "satz": "Lucullus sumptus maximos faciebat.",
+   "lemmata": [
+    "Lucullus",
+    "sumptus",
+    "magnus",
+    "facere"
+   ],
+   "markiert": 2,
+   "lemma": "magnus",
+   "bestimmung": {
+    "kasus": "Akk",
+    "numerus": "Pl",
+    "genus": "m",
+    "grad": "Sup"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Attribut",
+   "distraktoren": [
+    "Prädikatsnomen",
+    "Subjekt",
+    "Adverbiale"
+   ],
+   "erklaerung": "maximos: Superlativ von magnus, Akk. Pl. m wie sumptus (4. Deklination). sumptus facere: Ausgaben tätigen.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "magnus",
+    "maximus"
+   ]
+  },
+  {
+   "id": "l35-s10",
+   "satz": "In cena Luculli multum vini erat.",
+   "lemmata": [
+    "in",
+    "cena",
+    "Lucullus",
+    "multum",
+    "vinum",
+    "esse"
+   ],
+   "markiert": 4,
+   "lemma": "vinum",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "n"
+   },
+   "bezugswort": [
+    3
+   ],
+   "funktion": "Genitivus partitivus (Teilungsgenitiv)",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Subjekt",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "multum vini: „viel an Wein“ = viel Wein. vini hängt von multum ab (Genitivus partitivus); Luculli ist ein gewöhnliches Genitivattribut zu cena.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s11",
+   "satz": "Ubi terrarum nunc est Lucullus?",
+   "lemmata": [
+    "ubi",
+    "terra",
+    "nunc",
+    "esse",
+    "Lucullus"
+   ],
+   "markiert": 1,
+   "lemma": "terra",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Pl",
+    "genus": "f"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Genitivus partitivus (Teilungsgenitiv)",
+   "distraktoren": [
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Akkusativobjekt",
+    "Subjekt"
+   ],
+   "erklaerung": "ubi terrarum: „wo von den Ländern“ = wo in aller Welt? terrarum ist Gen. Pl. und hängt vom Fragewort ubi ab.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l35-s12",
+   "satz": "Lucullus aliquem ex amicis ad cenam vocavit.",
+   "lemmata": [
+    "Lucullus",
+    "aliquis",
+    "ex",
+    "amicus",
+    "ad",
+    "cena",
+    "vocare"
+   ],
+   "markiert": 1,
+   "lemma": "aliquis",
+   "bestimmung": {
+    "kasus": "Akk",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    6
+   ],
+   "funktion": "Akkusativobjekt",
+   "distraktoren": [
+    "Subjekt",
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Prädikatsnomen"
+   ],
+   "erklaerung": "aliquem: Akk. Sg. m von aliquis (irgendjemand). Mit ali-, weil kein si, nisi, num oder ne davorsteht.",
+   "eingefuehrt": "L35 G",
+   "gegenlesen": "offen",
+   "lexem_akzeptiert": [
+    "aliquis",
+    "aliquid"
+   ]
+  }
+ ],
+ "episode": {
+  "station": "Roma",
+  "titel": "Cena Marci",
+  "ort_de": "Rom, Haus der Familie",
+  "zeit": "zur Zeit Hadrians (2. Jh. n. Chr.)",
+  "kultur": "Lucullus multos annos imperator fuit, postea otio et cenis magnis gaudebat.",
+  "kultur_lemmata": [
+   "Lucullus",
+   "multus",
+   "annus",
+   "imperator",
+   "esse",
+   "postea",
+   "otium",
+   "et",
+   "cena",
+   "magnus",
+   "gaudere"
+  ],
+  "abschnitte": [
+   {
+    "text": "Marcus, filius Crassi, ex Asia Romam redit et amicos ad cenam vocat. Servo dicit: „Eme aliquid boni!“",
+    "lemmata": [
+     "Marcus",
+     "filius",
+     "Crassus",
+     "ex",
+     "Asia",
+     "Roma",
+     "redire",
+     "et",
+     "amicus",
+     "ad",
+     "cena",
+     "vocare",
+     "servus",
+     "dicere",
+     "emere",
+     "aliquis",
+     "bonus"
+    ],
+    "entscheidung": {
+     "frage": "Was soll der Sklave kaufen?",
+     "optionen": [
+      "etwas Gutes",
+      "irgendeinen guten Menschen",
+      "alles Gute"
+     ],
+     "richtig": 0,
+     "begruendung": "aliquid boni: „etwas an Gutem“ = etwas Gutes. boni ist Genitivus partitivus zu aliquid."
+    }
+   },
+   {
+    "text": "Servus domi videt: in amphoris satis vini est, sed in mensa nihil panis.",
+    "lemmata": [
+     "servus",
+     "domus",
+     "videre",
+     "in",
+     "amphora",
+     "satis",
+     "vinum",
+     "esse",
+     "sed",
+     "in",
+     "mensa",
+     "nihil",
+     "panis"
+    ],
+    "entscheidung": {
+     "frage": "Was muss der Sklave noch kaufen?",
+     "optionen": [
+      "Brot",
+      "Wein",
+      "Brot und Wein"
+     ],
+     "richtig": 0,
+     "begruendung": "satis vini: genug (an) Wein – Wein ist vorhanden. nihil panis: nichts (an) Brot – es fehlt Brot."
+    }
+   },
+   {
+    "text": "In foro mercator dicit: „Habeo panem bonum. Habeo etiam multum dulcium Asiae, quae Lucullus magno pretio emere solebat.“ Servus dubitat.",
+    "lemmata": [
+     "in",
+     "forum",
+     "mercator",
+     "dicere",
+     "habere",
+     "panis",
+     "bonus",
+     "habere",
+     "etiam",
+     "multum",
+     "dulcis",
+     "Asia",
+     "qui",
+     "Lucullus",
+     "magnus",
+     "pretium",
+     "emere",
+     "solere",
+     "servus",
+     "dubitare"
+    ],
+    "entscheidung": {
+     "frage": "Was kauft der Sklave für Marcus?",
+     "optionen": [
+      "nur Brot – die Ausgaben bleiben klein",
+      "Brot und viele teure Süßigkeiten aus Asia – wie bei Lukull"
+     ],
+     "richtig": null,
+     "begruendung": "Beide Entscheidungen lassen sich begründen. In der Station Augusta Treverorum (L37) kommt sie wieder.",
+     "wahl": "s2"
+    }
+   }
+  ],
+  "gegenlesen": "offen"
+ }
+}

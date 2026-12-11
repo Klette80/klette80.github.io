@@ -1,0 +1,1144 @@
+{
+ "lektion": 36,
+ "lehrwerk": "prima.nova",
+ "grammatik": "Formen von ferre; Genitiv und Ablativ der Beschaffenheit",
+ "quelle": "Lernset L36 (Ausdruck eines Online-Lernsets), 33 Einträge",
+ "portionen": {
+  "1": "Einträge 1–20",
+  "2": "Einträge 21–33"
+ },
+ "wortschatz": [
+  {
+   "id": "l36-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "ferre",
+   "angabe": "ferre, ferō, tulī, lātum",
+   "de": "bringen, tragen; ertragen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "ferō",
+    "perf": "tulī",
+    "ppp": "lātum"
+   },
+   "frage": "ferre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "ferre",
+    "inf": "ferre",
+    "praes": "ferō",
+    "perf": "tulī",
+    "ppp": "lātum"
+   }
+  },
+  {
+   "id": "l36-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "morbus",
+   "angabe": "morbus",
+   "de": "Krankheit",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "morbus",
+    "gen": "morbī",
+    "genus": "m",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l36-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "minus",
+   "angabe": "minus Adv.",
+   "de": "weniger",
+   "wortart": "wendung",
+   "lemmata": [
+    "parvus"
+   ]
+  },
+  {
+   "id": "l36-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "prius",
+   "angabe": "prius Adv.",
+   "de": "früher, zuerst",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "vorher"
+   ]
+  },
+  {
+   "id": "l36-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "memoria",
+   "angabe": "memoria",
+   "de": "Erinnerung, Gedächtnis; Zeit",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "memoria",
+    "gen": "memoriae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l36-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "memoria tenere",
+   "angabe": "memoriā tenēre",
+   "de": "im Gedächtnis behalten",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "behalten",
+    "sich merken",
+    "sich erinnern"
+   ],
+   "lemmata": [
+    "memoria",
+    "tenere"
+   ]
+  },
+  {
+   "id": "l36-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "illud philosophorum",
+   "angabe": "illud philosophōrum",
+   "de": "jenes bekannte Wort der Philosophen",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "jenes wort der philosophen",
+    "das bekannte wort der philosophen"
+   ],
+   "lemmata": [
+    "ille",
+    "philosophus"
+   ]
+  },
+  {
+   "id": "l36-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "atque",
+   "angabe": "atque / ac",
+   "de": "und, und auch; im Vergleich: wie, als",
+   "wortart": "wendung",
+   "lemmata": [
+    "ac"
+   ]
+  },
+  {
+   "id": "l36-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "condicio",
+   "angabe": "condiciō, condiciōnis f",
+   "de": "Bedingung, Lage, Verabredung",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "condiciō",
+    "gen": "condiciōnis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l36-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "scribere",
+   "angabe": "scrībere, scrībō, scrīpsī, scrīptum",
+   "de": "beschreiben, schreiben",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "scrībō",
+    "perf": "scrīpsī",
+    "ppp": "scrīptum"
+   },
+   "frage": "scrībere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "scrībere",
+    "praes": "scrībō",
+    "perf": "scrīpsī",
+    "ppp": "scrīptum"
+   }
+  },
+  {
+   "id": "l36-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "magnitudo",
+   "angabe": "magnitūdō, magnitūdinis f",
+   "de": "Größe",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "magnitūdō",
+    "gen": "magnitūdinis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  },
+  {
+   "id": "l36-012",
+   "nr": 12,
+   "portion": 1,
+   "lemma": "conferre",
+   "angabe": "cōnferre, cōnferō, cōntulī, collātum",
+   "de": "vergleichen; zusammentragen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cōnferō",
+    "perf": "cōntulī",
+    "ppp": "collātum"
+   },
+   "frage": "cōnferre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "ferre",
+    "inf": "cōnferre",
+    "praes": "cōnferō",
+    "perf": "cōntulī",
+    "ppp": "collātum",
+    "praefix": "con"
+   }
+  },
+  {
+   "id": "l36-013",
+   "nr": 13,
+   "portion": 1,
+   "lemma": "visere",
+   "angabe": "vīsere, vīsō, vīsī, vīsum",
+   "de": "besichtigen, besuchen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "vīsō",
+    "perf": "vīsī",
+    "ppp": "vīsum"
+   },
+   "frage": "vīsere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "vīsere",
+    "praes": "vīsō",
+    "perf": "vīsī",
+    "ppp": "vīsum"
+   }
+  },
+  {
+   "id": "l36-014",
+   "nr": 14,
+   "portion": 1,
+   "lemma": "afferre",
+   "angabe": "afferre, afferō, attulī, allātum",
+   "de": "bringen, herbeibringen, mitbringen; melden",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "afferō",
+    "perf": "attulī",
+    "ppp": "allātum"
+   },
+   "frage": "afferre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "ferre",
+    "inf": "afferre",
+    "praes": "afferō",
+    "perf": "attulī",
+    "ppp": "allātum",
+    "praefix": "af"
+   }
+  },
+  {
+   "id": "l36-015",
+   "nr": 15,
+   "portion": 1,
+   "lemma": "quidam",
+   "angabe": "quīdam, quaedam, quoddam (Akk. Sg. quendam, quandam)",
+   "de": "ein gewisser, (irgend)einer; Pl. einige",
+   "wortart": "pronomen",
+   "akzeptiert": [
+    "einige",
+    "ein bestimmter"
+   ],
+   "morph": {
+    "wa": "pronomen",
+    "tabelle": "quidam"
+   }
+  },
+  {
+   "id": "l36-016",
+   "nr": 16,
+   "portion": 1,
+   "lemma": "aedis",
+   "angabe": "aedis, aedis f (Gen. Pl. -ium)",
+   "de": "Tempel; Pl. Haus, Gebäude",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "haus",
+    "gebäude"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "aedis",
+    "gen": "aedis",
+    "genus": "f",
+    "klasse": "3-misch"
+   }
+  },
+  {
+   "id": "l36-017",
+   "nr": 17,
+   "portion": 1,
+   "lemma": "theatrum",
+   "angabe": "theātrum",
+   "de": "Theater",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "theātrum",
+    "gen": "theātrī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l36-018",
+   "nr": 18,
+   "portion": 1,
+   "lemma": "cernere",
+   "angabe": "cernere, cernō",
+   "de": "sehen, bemerken",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cernō"
+   },
+   "frage": "cernere",
+   "akzeptiert": [
+    "erkennen",
+    "wahrnehmen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "cernere",
+    "praes": "cernō"
+   }
+  },
+  {
+   "id": "l36-019",
+   "nr": 19,
+   "portion": 1,
+   "lemma": "statura",
+   "angabe": "statūra",
+   "de": "Gestalt, Statur",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "körpergröße",
+    "größe",
+    "wuchs"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "statūra",
+    "gen": "statūrae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l36-020",
+   "nr": 20,
+   "portion": 1,
+   "lemma": "descendere",
+   "angabe": "dēscendere, dēscendō, dēscendī, dēscēnsum",
+   "de": "herabsteigen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "dēscendō",
+    "perf": "dēscendī",
+    "ppp": "dēscēnsum"
+   },
+   "frage": "dēscendere",
+   "akzeptiert": [
+    "hinabsteigen",
+    "heruntersteigen",
+    "herabkommen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "dēscendere",
+    "praes": "dēscendō",
+    "perf": "dēscendī",
+    "ppp": "dēscēnsum"
+   }
+  },
+  {
+   "id": "l36-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "eiusmodi",
+   "angabe": "ēiusmodī indekl.",
+   "de": "derartig, so beschaffen",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "solch",
+    "solche",
+    "so"
+   ]
+  },
+  {
+   "id": "l36-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "auferre",
+   "angabe": "auferre, auferō, abstulī, ablātum",
+   "de": "rauben, wegbringen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "auferō",
+    "perf": "abstulī",
+    "ppp": "ablātum"
+   },
+   "frage": "auferre",
+   "akzeptiert": [
+    "wegtragen",
+    "wegnehmen",
+    "stehlen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "ferre",
+    "inf": "auferre",
+    "praes": "auferō",
+    "perf": "abstulī",
+    "ppp": "ablātum",
+    "praefix": "au"
+   }
+  },
+  {
+   "id": "l36-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "impius",
+   "angabe": "impius, a, um",
+   "de": "gottlos, gewissenlos",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "impius",
+    "f": "impia",
+    "n": "impium",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l36-024",
+   "nr": 24,
+   "portion": 2,
+   "lemma": "postremo",
+   "angabe": "postrēmō Adv.",
+   "de": "schließlich; kurz (gesagt)",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "zuletzt",
+    "endlich"
+   ]
+  },
+  {
+   "id": "l36-025",
+   "nr": 25,
+   "portion": 2,
+   "lemma": "praesidium",
+   "angabe": "praesidium",
+   "de": "(Wach-)Posten, Schutz(truppe)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "schutz",
+    "wache",
+    "besatzung"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "praesidium",
+    "gen": "praesidiī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l36-026",
+   "nr": 26,
+   "portion": 2,
+   "lemma": "tunc",
+   "angabe": "tunc Adv.",
+   "de": "damals, dann",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l36-027",
+   "nr": 27,
+   "portion": 2,
+   "lemma": "circumvenire",
+   "angabe": "circumvenīre, circumveniō, circumvēnī, circumventum",
+   "de": "umringen, umzingeln",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "circumveniō",
+    "perf": "circumvēnī",
+    "ppp": "circumventum"
+   },
+   "frage": "circumvenīre",
+   "akzeptiert": [
+    "umgeben",
+    "einkreisen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "i",
+    "inf": "circumvenīre",
+    "praes": "circumveniō",
+    "perf": "circumvēnī",
+    "ppp": "circumventum"
+   }
+  },
+  {
+   "id": "l36-028",
+   "nr": 28,
+   "portion": 2,
+   "lemma": "avertere",
+   "angabe": "avertere, averto, averti, aversum",
+   "de": "abwenden, vertreiben",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "averto",
+    "perf": "averti",
+    "ppp": "aversum"
+   },
+   "frage": "avertere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "avertere",
+    "praes": "averto",
+    "perf": "averti",
+    "ppp": "aversum"
+   }
+  },
+  {
+   "id": "l36-029",
+   "nr": 29,
+   "portion": 2,
+   "lemma": "foras",
+   "angabe": "foras (Adverb)",
+   "de": "heraus, hinaus (wohin?)",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "nach draußen",
+    "raus",
+    "hinaus"
+   ]
+  },
+  {
+   "id": "l36-030",
+   "nr": 30,
+   "portion": 2,
+   "lemma": "laetus",
+   "angabe": "laetus, a, um",
+   "de": "froh, fruchtbar",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "fröhlich",
+    "glücklich"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "laetus",
+    "f": "laeta",
+    "n": "laetum"
+   }
+  },
+  {
+   "id": "l36-031",
+   "nr": 31,
+   "portion": 2,
+   "lemma": "Diana",
+   "angabe": "Diana, ae f",
+   "de": "Diana (Göttin der Jagd und Natur; griechisch Artemis)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "artemis",
+    "diana"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "Diana",
+    "gen": "Dianae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l36-032",
+   "nr": 32,
+   "portion": 2,
+   "lemma": "Ephesius",
+   "angabe": "Ephesius, a, um",
+   "de": "aus Ephesos",
+   "wortart": "adjektiv",
+   "akzeptiert": [
+    "ephesisch",
+    "aus ephesus"
+   ],
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "Ephesius",
+    "f": "Ephesia",
+    "n": "Ephesium",
+    "steigerbar": false
+   }
+  },
+  {
+   "id": "l36-033",
+   "nr": 33,
+   "portion": 2,
+   "lemma": "Ephesii",
+   "angabe": "Ephesii, orum m (Pl.)",
+   "de": "die Ephesier (Einwohner von Ephesos)",
+   "wortart": "nomen",
+   "akzeptiert": [
+    "epheser",
+    "ephesier"
+   ],
+   "morph": {
+    "wa": "nomen",
+    "nom": "Ephesii",
+    "gen": "Ephesiorum",
+    "genus": "m",
+    "klasse": "o-pl",
+    "nurPlural": true
+   }
+  }
+ ],
+ "formen_im_satz": [
+  {
+   "id": "l36-s01",
+   "satz": "Demetrius erat vir magnae audaciae.",
+   "lemmata": [
+    "Demetrius",
+    "esse",
+    "vir",
+    "magnus",
+    "audacia"
+   ],
+   "markiert": 4,
+   "lemma": "audacia",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Genitiv der Beschaffenheit",
+   "distraktoren": [
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Dativ des Zwecks (wozu?)"
+   ],
+   "erklaerung": "Genitiv der Beschaffenheit: Er nennt eine Eigenschaft einer Person und steht immer mit Attribut (magnae): „ein Mann von großer Kühnheit“.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen",
+   "formgleich": "Gen. Sg., Dat. Sg. oder Nom. Pl.; im Satz nur Genitiv vertretbar"
+  },
+  {
+   "id": "l36-s02",
+   "satz": "Navis merces Romam fert.",
+   "lemmata": [
+    "navis",
+    "merx",
+    "Roma",
+    "ferre"
+   ],
+   "markiert": 3,
+   "lemma": "ferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Praes",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Gegenwart",
+   "distraktoren": [
+    "Prädikat: Vergangenheit",
+    "Prädikat: Zukunft"
+   ],
+   "erklaerung": "fer-t: Präsensstamm fer- ohne Bindevokal + Endung -t (vgl. reg-i-t). Lernform: ferre, fero, tuli, latum.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s03",
+   "satz": "Mercatores multa dona ad aedem Dianae afferebant.",
+   "lemmata": [
+    "mercator",
+    "multus",
+    "donum",
+    "ad",
+    "aedis",
+    "Diana",
+    "afferre"
+   ],
+   "markiert": 6,
+   "lemma": "afferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Pl",
+    "tempus": "Impf",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Vergangenheit",
+   "distraktoren": [
+    "Prädikat: Gegenwart",
+    "Prädikat: Zukunft"
+   ],
+   "erklaerung": "af-fer-e-ba-nt: Kompositum von ferre (ad + ferre), Imperfekt mit Kennzeichen -ba-.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s04",
+   "satz": "Quis statuam Dianae ex aede abstulit?",
+   "lemmata": [
+    "quis",
+    "statua",
+    "Diana",
+    "ex",
+    "aedis",
+    "auferre"
+   ],
+   "markiert": 5,
+   "lemma": "auferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Perf",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Vergangenheit",
+   "distraktoren": [
+    "Prädikat: Gegenwart",
+    "Prädikat: Zukunft"
+   ],
+   "erklaerung": "abstul-it: Perfektstamm von auferre (abstuli) + Endung -it. Das Präsens hieße aufert.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s05",
+   "satz": "Demetrius hominem parva statura in theatro vidit.",
+   "lemmata": [
+    "Demetrius",
+    "homo",
+    "parvus",
+    "statura",
+    "in",
+    "theatrum",
+    "videre"
+   ],
+   "markiert": 3,
+   "lemma": "statura",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Ablativ der Beschaffenheit",
+   "distraktoren": [
+    "Ablativ des Mittels",
+    "Genitiv der Beschaffenheit",
+    "Subjekt"
+   ],
+   "erklaerung": "Ablativ der Beschaffenheit mit Attribut (parva): „einen Menschen von kleiner Gestalt“. statura kann für sich auch Nom. Sg. sein; Attribut und Bezugswort hominem entscheiden.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen",
+   "formgleich": "Nom. oder Abl. Sg.; im Satz nur Ablativ vertretbar"
+  },
+  {
+   "id": "l36-s06",
+   "satz": "Aedis Dianae magnitudine egregia erat.",
+   "lemmata": [
+    "aedis",
+    "Diana",
+    "magnitudo",
+    "egregius",
+    "esse"
+   ],
+   "markiert": 2,
+   "lemma": "magnitudo",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Ablativ der Beschaffenheit",
+   "distraktoren": [
+    "Ablativ des Mittels",
+    "Ablativ des Vergleichs",
+    "Genitiv der Beschaffenheit"
+   ],
+   "erklaerung": "Ablativ der Beschaffenheit mit Attribut (egregia), hier beim Prädikat erat: „Der Tempel der Diana war von außergewöhnlicher Größe.“",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s07",
+   "satz": "Demetrius omnia verba Pauli memoria tenebat.",
+   "lemmata": [
+    "Demetrius",
+    "omnis",
+    "verbum",
+    "Paulus",
+    "memoria",
+    "tenere"
+   ],
+   "markiert": 4,
+   "lemma": "memoria",
+   "bestimmung": {
+    "kasus": "Abl",
+    "numerus": "Sg",
+    "genus": "f"
+   },
+   "bezugswort": [
+    5
+   ],
+   "funktion": "Ablativ des Mittels",
+   "distraktoren": [
+    "Ablativ der Beschaffenheit",
+    "Subjekt",
+    "Ablativ des Vergleichs"
+   ],
+   "erklaerung": "memoria tenere: im Gedächtnis behalten – wodurch? Ablativ des Mittels. Kein Ablativ der Beschaffenheit: memoria beschreibt hier keine Person und hat kein Attribut.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen",
+   "formgleich": "Nom. oder Abl. Sg.; im Satz nur Ablativ vertretbar"
+  },
+  {
+   "id": "l36-s08",
+   "satz": "Cras merces in forum feram.",
+   "lemmata": [
+    "cras",
+    "merx",
+    "in",
+    "forum",
+    "ferre"
+   ],
+   "markiert": 4,
+   "lemma": "ferre",
+   "bestimmung": {
+    "person": "1",
+    "numerus": "Sg",
+    "tempus": "Fut1",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [],
+   "funktion": "Prädikat: Zukunft",
+   "distraktoren": [
+    "Prädikat: Gegenwart",
+    "Prädikat: Vergangenheit"
+   ],
+   "erklaerung": "fer-a-m ist formgleich: Futur I oder Konjunktiv Präsens. cras („morgen“) zeigt die Zukunft: „Morgen werde ich die Waren auf den Markt bringen.“",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen",
+   "formgleich": "Fut. I Ind. oder Präs. Konj.; im Satz nur Futur vertretbar"
+  },
+  {
+   "id": "l36-s09",
+   "satz": "Mercatores Ephesii pretia mercium conferunt.",
+   "lemmata": [
+    "mercator",
+    "Ephesius",
+    "pretium",
+    "merx",
+    "conferre"
+   ],
+   "markiert": 4,
+   "lemma": "conferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Pl",
+    "tempus": "Praes",
+    "modus": "Ind",
+    "genus_verbi": "Akt"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Gegenwart",
+   "distraktoren": [
+    "Prädikat: Vergangenheit",
+    "Prädikat: Zukunft"
+   ],
+   "erklaerung": "con-fer-u-nt: Kompositum von ferre; im Präsens mit Bindevokal u wie reg-u-nt.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s10",
+   "satz": "Marcus est iuvenis magni ingenii.",
+   "lemmata": [
+    "Marcus",
+    "esse",
+    "iuvenis",
+    "magnus",
+    "ingenium"
+   ],
+   "markiert": 4,
+   "lemma": "ingenium",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "n"
+   },
+   "bezugswort": [
+    2
+   ],
+   "funktion": "Genitiv der Beschaffenheit",
+   "distraktoren": [
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Ablativ der Beschaffenheit"
+   ],
+   "erklaerung": "Genitiv der Beschaffenheit mit Attribut (magni): „ein junger Mann von großer Begabung“.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s11",
+   "satz": "Statua Dianae in theatrum fertur.",
+   "lemmata": [
+    "statua",
+    "Diana",
+    "in",
+    "theatrum",
+    "ferre"
+   ],
+   "markiert": 4,
+   "lemma": "ferre",
+   "bestimmung": {
+    "person": "3",
+    "numerus": "Sg",
+    "tempus": "Praes",
+    "modus": "Ind",
+    "genus_verbi": "Pass"
+   },
+   "bezugswort": [
+    0
+   ],
+   "funktion": "Prädikat: Gegenwart",
+   "distraktoren": [
+    "Prädikat: Vergangenheit",
+    "Prädikat: Zukunft"
+   ],
+   "erklaerung": "fer-tur: Passiv Präsens, wie im Aktiv ohne Bindevokal (vgl. reg-i-tur).",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  },
+  {
+   "id": "l36-s12",
+   "satz": "Paulus, vir magni animi, multos Ephesios a Diana avertit.",
+   "lemmata": [
+    "Paulus",
+    "vir",
+    "magnus",
+    "animus",
+    "multus",
+    "Ephesii",
+    "a",
+    "Diana",
+    "avertere"
+   ],
+   "markiert": 3,
+   "lemma": "animus",
+   "bestimmung": {
+    "kasus": "Gen",
+    "numerus": "Sg",
+    "genus": "m"
+   },
+   "bezugswort": [
+    1
+   ],
+   "funktion": "Genitiv der Beschaffenheit",
+   "distraktoren": [
+    "Genitivus partitivus (Teilungsgenitiv)",
+    "Genitiv der Zugehörigkeit (bei esse)",
+    "Ablativ der Beschaffenheit"
+   ],
+   "erklaerung": "Genitiv der Beschaffenheit mit Attribut (magni): „ein Mann von großem Mut“; vir magni animi ist Apposition zu Paulus.",
+   "eingefuehrt": "L36 G",
+   "gegenlesen": "offen"
+  }
+ ],
+ "episode": {
+  "station": "Ephesus",
+  "titel": "Statua rapta",
+  "ort_de": "Ephesos, Werkstatt des Demetrius",
+  "zeit": "zur Zeit Hadrians (2. Jh. n. Chr.)",
+  "kultur": "Ephesii aedem Dianae magnitudine egregia habebant.",
+  "kultur_lemmata": [
+   "Ephesii",
+   "aedis",
+   "Diana",
+   "magnitudo",
+   "egregius",
+   "habere"
+  ],
+  "abschnitte": [
+   {
+    "text": "Demetrius Marco scribit: „Homo quidam statuam Dianae, quam tibi vendere volebam, ex domo mea abstulit.“",
+    "lemmata": [
+     "Demetrius",
+     "Marcus",
+     "scribere",
+     "homo",
+     "quidam",
+     "statua",
+     "Diana",
+     "qui",
+     "tu",
+     "vendere",
+     "velle",
+     "ex",
+     "domus",
+     "meus",
+     "auferre"
+    ],
+    "entscheidung": {
+     "frage": "Was ist geschehen?",
+     "optionen": [
+      "Jemand hat eine Statue aus dem Haus des Demetrius weggenommen.",
+      "Demetrius hat Marcus eine Statue gebracht.",
+      "Marcus hat eine Statue verkauft."
+     ],
+     "richtig": 0,
+     "begruendung": "abstulit: Perfekt von auferre (rauben, wegbringen). homo quidam: ein gewisser Mensch."
+    }
+   },
+   {
+    "text": "„Servus meus eum vidit: virum parva statura et magnae audaciae. Postea in theatro homines cernebam.“",
+    "lemmata": [
+     "servus",
+     "meus",
+     "is",
+     "videre",
+     "vir",
+     "parvus",
+     "statura",
+     "et",
+     "magnus",
+     "audacia",
+     "postea",
+     "in",
+     "theatrum",
+     "homo",
+     "cernere"
+    ]
+   },
+   {
+    "text": "„Primus erat vir magna statura. Alter erat homo parva statura, sed magni timoris. Tertius erat vir parva statura et magnae audaciae.“",
+    "lemmata": [
+     "primus",
+     "esse",
+     "vir",
+     "magnus",
+     "statura",
+     "alter",
+     "esse",
+     "homo",
+     "parvus",
+     "statura",
+     "sed",
+     "magnus",
+     "timor",
+     "tertius",
+     "esse",
+     "vir",
+     "parvus",
+     "statura",
+     "et",
+     "magnus",
+     "audacia"
+    ],
+    "entscheidung": {
+     "frage": "Wer hat die Statue weggenommen?",
+     "optionen": [
+      "der dritte Mann",
+      "der erste Mann",
+      "der zweite Mann"
+     ],
+     "richtig": 0,
+     "begruendung": "Gesucht ist ein Mann parva statura et magnae audaciae (Ablativ und Genitiv der Beschaffenheit). Der erste ist groß (magna statura), der zweite ängstlich (magni timoris)."
+    }
+   },
+   {
+    "text": "„Statuam recepi. Tibi eam vendo, sed magno pretio.“",
+    "lemmata": [
+     "statua",
+     "recipere",
+     "tu",
+     "is",
+     "vendere",
+     "sed",
+     "magnus",
+     "pretium"
+    ],
+    "entscheidung": {
+     "frage": "Was tut Marcus?",
+     "optionen": [
+      "Er kauft die Statue, obwohl sie teuer ist.",
+      "Er kauft die Statue nicht."
+     ],
+     "richtig": null,
+     "begruendung": "Beide Entscheidungen lassen sich begründen. In der Station Augusta Treverorum (L37) kommt sie wieder.",
+     "wahl": "s3"
+    }
+   }
+  ],
+  "gegenlesen": "offen"
+ }
+}

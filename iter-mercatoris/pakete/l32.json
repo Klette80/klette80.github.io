@@ -1,0 +1,513 @@
+{
+ "lektion": 32,
+ "lehrwerk": "prima.nova",
+ "grammatik": "5. Deklination (res, dies, spes, fides); unpersönliche Verben (libet, pudet)",
+ "quelle": "Lernwortschatz L32 (Verlagsdatei, .doc), 30 Einträge",
+ "portionen": {
+  "1": "Einträge 1–16",
+  "2": "Einträge 17–30"
+ },
+ "wortschatz": [
+  {
+   "id": "l32-001",
+   "nr": 1,
+   "portion": 1,
+   "lemma": "res",
+   "angabe": "rēs, reī f",
+   "de": "Angelegenheit, Ding, Sache",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "rēs",
+    "gen": "reī",
+    "genus": "f",
+    "klasse": "5"
+   }
+  },
+  {
+   "id": "l32-002",
+   "nr": 2,
+   "portion": 1,
+   "lemma": "fides",
+   "angabe": "fidēs, fideī f",
+   "de": "Glaube, Treue, Vertrauen, Zuverlässigkeit",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "fidēs",
+    "gen": "fideī",
+    "genus": "f",
+    "klasse": "5"
+   }
+  },
+  {
+   "id": "l32-003",
+   "nr": 3,
+   "portion": 1,
+   "lemma": "vastus",
+   "angabe": "vāstus, a, um",
+   "de": "riesig; öde, verwüstet",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "ao",
+    "m": "vāstus",
+    "f": "vāsta",
+    "n": "vāstum"
+   }
+  },
+  {
+   "id": "l32-004",
+   "nr": 4,
+   "portion": 1,
+   "lemma": "vitam agere",
+   "angabe": "vītam agere",
+   "de": "(sein) Leben führen",
+   "wortart": "wendung",
+   "lemmata": [
+    "vita",
+    "agere"
+   ]
+  },
+  {
+   "id": "l32-005",
+   "nr": 5,
+   "portion": 1,
+   "lemma": "malum",
+   "angabe": "malum",
+   "de": "Leid, Übel, Unglück",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "malum",
+    "gen": "malī",
+    "genus": "n",
+    "klasse": "o"
+   }
+  },
+  {
+   "id": "l32-006",
+   "nr": 6,
+   "portion": 1,
+   "lemma": "cogere",
+   "angabe": "cōgere, cōgō, coēgī, coāctum",
+   "de": "(ver)sammeln, zwingen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cōgō",
+    "perf": "coēgī",
+    "ppp": "coāctum"
+   },
+   "frage": "cōgere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "cōgere",
+    "praes": "cōgō",
+    "perf": "coēgī",
+    "ppp": "coāctum"
+   }
+  },
+  {
+   "id": "l32-007",
+   "nr": 7,
+   "portion": 1,
+   "lemma": "praestare",
+   "angabe": "praestāre, praestō, praestitī",
+   "de": "m. Dat.: übertreffen; m. Akk.: gewähren, leisten, zeigen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "praestō",
+    "perf": "praestitī"
+   },
+   "frage": "praestāre",
+   "akzeptiert": [
+    "übertreffen",
+    "gewähren",
+    "leisten",
+    "zeigen"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "praestāre",
+    "praes": "praestō",
+    "perf": "praestitī"
+   }
+  },
+  {
+   "id": "l32-008",
+   "nr": 8,
+   "portion": 1,
+   "lemma": "fidem praestare",
+   "angabe": "fidem praestāre",
+   "de": "die Treue halten",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "treue halten"
+   ],
+   "lemmata": [
+    "fides",
+    "praestare"
+   ]
+  },
+  {
+   "id": "l32-009",
+   "nr": 9,
+   "portion": 1,
+   "lemma": "adventus",
+   "angabe": "adventus, adventūs m",
+   "de": "Ankunft",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "adventus",
+    "gen": "adventūs",
+    "genus": "m",
+    "klasse": "4"
+   }
+  },
+  {
+   "id": "l32-010",
+   "nr": 10,
+   "portion": 1,
+   "lemma": "dies",
+   "angabe": "diēs, diēī m",
+   "de": "Tag",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "diēs",
+    "gen": "diēī",
+    "genus": "m",
+    "klasse": "5"
+   }
+  },
+  {
+   "id": "l32-011",
+   "nr": 11,
+   "portion": 1,
+   "lemma": "dies noctesque",
+   "angabe": "diēs noctēsque",
+   "de": "Tage und Nächte (lang) (wie lange?)",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "tag und nacht"
+   ],
+   "lemmata": [
+    "dies",
+    "nox"
+   ]
+  },
+  {
+   "id": "l32-012",
+   "nr": 12,
+   "portion": 1,
+   "lemma": "sollicitare",
+   "angabe": "sollicitāre, sollicitō",
+   "de": "aufhetzen, beunruhigen, erregen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "sollicitō"
+   },
+   "frage": "sollicitāre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "sollicitāre",
+    "praes": "sollicitō"
+   }
+  },
+  {
+   "id": "l32-013",
+   "nr": 13,
+   "portion": 1,
+   "lemma": "subire",
+   "angabe": "subīre, subeō, subiī, subitum",
+   "de": "auf sich nehmen, herangehen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "subeō",
+    "perf": "subiī",
+    "ppp": "subitum"
+   },
+   "frage": "subīre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "ire",
+    "inf": "subīre",
+    "praes": "subeō",
+    "perf": "subiī",
+    "ppp": "subitum",
+    "praefix": "sub",
+    "passiv": false
+   }
+  },
+  {
+   "id": "l32-014",
+   "nr": 14,
+   "portion": 1,
+   "lemma": "labores subire",
+   "angabe": "labōrēs subīre",
+   "de": "Arbeiten verrichten",
+   "wortart": "wendung",
+   "akzeptiert": [
+    "arbeiten auf sich nehmen",
+    "mühen auf sich nehmen"
+   ],
+   "lemmata": [
+    "labor",
+    "subire"
+   ]
+  },
+  {
+   "id": "l32-015",
+   "nr": 15,
+   "portion": 1,
+   "lemma": "libet",
+   "angabe": "libet, libuit",
+   "de": "es gefällt",
+   "wortart": "verb"
+  },
+  {
+   "id": "l32-016",
+   "nr": 16,
+   "portion": 1,
+   "lemma": "quo",
+   "angabe": "quō",
+   "de": "wohin, wo, wie",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l32-017",
+   "nr": 17,
+   "portion": 2,
+   "lemma": "quisnam",
+   "angabe": "quisnam, quidnam",
+   "de": "wer denn, was denn?",
+   "wortart": "pronomen"
+  },
+  {
+   "id": "l32-018",
+   "nr": 18,
+   "portion": 2,
+   "lemma": "incendere",
+   "angabe": "incendere, incendō, incendī, incēnsum",
+   "de": "entflammen, in Brand stecken",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "incendō",
+    "perf": "incendī",
+    "ppp": "incēnsum"
+   },
+   "frage": "incendere",
+   "akzeptiert": [
+    "anzünden"
+   ],
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "incendere",
+    "praes": "incendō",
+    "perf": "incendī",
+    "ppp": "incēnsum"
+   }
+  },
+  {
+   "id": "l32-019",
+   "nr": 19,
+   "portion": 2,
+   "lemma": "satis",
+   "angabe": "satis Adv.",
+   "de": "genug",
+   "wortart": "partikel"
+  },
+  {
+   "id": "l32-020",
+   "nr": 20,
+   "portion": 2,
+   "lemma": "pudet",
+   "angabe": "pudet, puduit",
+   "de": "es beschämt",
+   "wortart": "verb"
+  },
+  {
+   "id": "l32-021",
+   "nr": 21,
+   "portion": 2,
+   "lemma": "quasi",
+   "angabe": "quasi Adv.",
+   "de": "gleichsam, geradezu, fast",
+   "wortart": "partikel",
+   "akzeptiert": [
+    "wie",
+    "als ob"
+   ]
+  },
+  {
+   "id": "l32-022",
+   "nr": 22,
+   "portion": 2,
+   "lemma": "spes",
+   "angabe": "spēs, speī f",
+   "de": "Erwartung, Hoffnung",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "spēs",
+    "gen": "speī",
+    "genus": "f",
+    "klasse": "5"
+   }
+  },
+  {
+   "id": "l32-023",
+   "nr": 23,
+   "portion": 2,
+   "lemma": "dedere",
+   "angabe": "dēdere, dēdō, dēdidī, dēditum",
+   "de": "ausliefern, übergeben",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "dēdō",
+    "perf": "dēdidī",
+    "ppp": "dēditum"
+   },
+   "frage": "dēdere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "dēdere",
+    "praes": "dēdō",
+    "perf": "dēdidī",
+    "ppp": "dēditum"
+   }
+  },
+  {
+   "id": "l32-024",
+   "nr": 24,
+   "portion": 2,
+   "lemma": "flamma",
+   "angabe": "flamma",
+   "de": "Feuer, Flamme",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "flamma",
+    "gen": "flammae",
+    "genus": "f",
+    "klasse": "a"
+   }
+  },
+  {
+   "id": "l32-025",
+   "nr": 25,
+   "portion": 2,
+   "lemma": "dubitare",
+   "angabe": "dubitāre, dubitō",
+   "de": "zögern; zweifeln",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "dubitō"
+   },
+   "frage": "dubitāre",
+   "morph": {
+    "wa": "verb",
+    "klasse": "a",
+    "inf": "dubitāre",
+    "praes": "dubitō"
+   }
+  },
+  {
+   "id": "l32-026",
+   "nr": 26,
+   "portion": 2,
+   "lemma": "cedere",
+   "angabe": "cēdere, cēdō, cessī, cessum",
+   "de": "gehen, nachgeben, weichen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "cēdō",
+    "perf": "cessī",
+    "ppp": "cessum"
+   },
+   "frage": "cēdere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "cēdere",
+    "praes": "cēdō",
+    "perf": "cessī",
+    "ppp": "cessum"
+   }
+  },
+  {
+   "id": "l32-027",
+   "nr": 27,
+   "portion": 2,
+   "lemma": "levis",
+   "angabe": "levis, e",
+   "de": "leicht, leichtsinnig",
+   "wortart": "adjektiv",
+   "morph": {
+    "wa": "adjektiv",
+    "klasse": "3",
+    "m": "levis",
+    "f": "levis",
+    "n": "leve",
+    "gen": "levis"
+   }
+  },
+  {
+   "id": "l32-028",
+   "nr": 28,
+   "portion": 2,
+   "lemma": "res adversae",
+   "angabe": "rēs adversae f Pl.",
+   "de": "unglückliche Umstände, Unglück",
+   "wortart": "wendung",
+   "lemmata": [
+    "res",
+    "adversus"
+   ]
+  },
+  {
+   "id": "l32-029",
+   "nr": 29,
+   "portion": 2,
+   "lemma": "accidere",
+   "angabe": "accidere, accidō, accidī",
+   "de": "geschehen, sich ereignen",
+   "wortart": "verb",
+   "stammformen": {
+    "praes": "accidō",
+    "perf": "accidī"
+   },
+   "frage": "accidere",
+   "morph": {
+    "wa": "verb",
+    "klasse": "kons",
+    "inf": "accidere",
+    "praes": "accidō",
+    "perf": "accidī"
+   }
+  },
+  {
+   "id": "l32-030",
+   "nr": 30,
+   "portion": 2,
+   "lemma": "ratio",
+   "angabe": "ratiō, ratiōnis f",
+   "de": "Grund, Vernunft, Überlegung; Berechnung; Art und Weise",
+   "wortart": "nomen",
+   "morph": {
+    "wa": "nomen",
+    "nom": "ratiō",
+    "gen": "ratiōnis",
+    "genus": "f",
+    "klasse": "3"
+   }
+  }
+ ],
+ "formen_im_satz": []
+}
